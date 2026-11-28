@@ -1,5 +1,5 @@
 {
-  "revision": 2,
+  "revision": 3,
   "words": [
     {
       "language": "en",
@@ -615,6 +615,1879 @@
       "plural": null,
       "example": "Die Studie untersucht seine Verbreitung.",
       "exampleTranslation": "Исследование изучает его распространённость."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "bathroom",
+      "translation": "ванная комната",
+      "category": "Дом и быт",
+      "example": "The bathroom is clean.",
+      "exampleTranslation": "Ванная комната чистая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Badezimmer",
+      "translation": "ванная комната",
+      "category": "Дом и быт",
+      "plural": "die Badezimmer",
+      "example": "Das Badezimmer ist sauber.",
+      "exampleTranslation": "Ванная комната чистая."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "shower",
+      "translation": "душ",
+      "category": "Дом и быт",
+      "example": "I take a shower every morning.",
+      "exampleTranslation": "Я принимаю душ каждое утро."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Dusche",
+      "translation": "душ",
+      "category": "Дом и быт",
+      "plural": "die Duschen",
+      "example": "Ich dusche jeden Morgen.",
+      "exampleTranslation": "Я принимаю душ каждое утро."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "soap",
+      "translation": "мыло",
+      "category": "Дом и быт",
+      "example": "The soap smells good.",
+      "exampleTranslation": "Мыло приятно пахнет."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Seife",
+      "translation": "мыло",
+      "category": "Дом и быт",
+      "plural": "die Seifen",
+      "example": "Die Seife riecht gut.",
+      "exampleTranslation": "Мыло приятно пахнет."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "toothbrush",
+      "translation": "зубная щётка",
+      "category": "Дом и быт",
+      "example": "I need a new toothbrush.",
+      "exampleTranslation": "Мне нужна новая зубная щётка."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Zahnbürste",
+      "translation": "зубная щётка",
+      "category": "Дом и быт",
+      "plural": "die Zahnbürsten",
+      "example": "Ich brauche eine neue Zahnbürste.",
+      "exampleTranslation": "Мне нужна новая зубная щётка."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "blanket",
+      "translation": "одеяло",
+      "category": "Дом и быт",
+      "example": "The blanket is warm.",
+      "exampleTranslation": "Одеяло тёплое."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Decke",
+      "translation": "одеяло",
+      "category": "Дом и быт",
+      "plural": "die Decken",
+      "example": "Die Decke ist warm.",
+      "exampleTranslation": "Одеяло тёплое."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "pillow",
+      "translation": "подушка",
+      "category": "Дом и быт",
+      "example": "The pillow is soft.",
+      "exampleTranslation": "Подушка мягкая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Kissen",
+      "translation": "подушка",
+      "category": "Дом и быт",
+      "plural": "die Kissen",
+      "example": "Das Kissen ist weich.",
+      "exampleTranslation": "Подушка мягкая."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "fridge",
+      "translation": "холодильник",
+      "category": "Дом и быт",
+      "example": "The milk is in the fridge.",
+      "exampleTranslation": "Молоко в холодильнике."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Kühlschrank",
+      "translation": "холодильник",
+      "category": "Дом и быт",
+      "plural": "die Kühlschränke",
+      "example": "Die Milch ist im Kühlschrank.",
+      "exampleTranslation": "Молоко в холодильнике."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "oven",
+      "translation": "духовка",
+      "category": "Дом и быт",
+      "example": "The oven is hot.",
+      "exampleTranslation": "Духовка горячая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Backofen",
+      "translation": "духовка",
+      "category": "Дом и быт",
+      "plural": "die Backöfen",
+      "example": "Der Backofen ist heiss.",
+      "exampleTranslation": "Духовка горячая."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "onion",
+      "translation": "лук",
+      "category": "Еда и напитки",
+      "example": "Cut the onion.",
+      "exampleTranslation": "Нарежь лук."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Zwiebel",
+      "translation": "лук",
+      "category": "Еда и напитки",
+      "plural": "die Zwiebeln",
+      "example": "Schneide die Zwiebel.",
+      "exampleTranslation": "Нарежь лук."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "carrot",
+      "translation": "морковь",
+      "category": "Еда и напитки",
+      "example": "The rabbit eats a carrot.",
+      "exampleTranslation": "Кролик ест морковь."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Karotte",
+      "translation": "морковь",
+      "category": "Еда и напитки",
+      "plural": "die Karotten",
+      "example": "Das Kaninchen frisst eine Karotte.",
+      "exampleTranslation": "Кролик ест морковь."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "potato",
+      "translation": "картофель",
+      "category": "Еда и напитки",
+      "example": "I cook potatoes.",
+      "exampleTranslation": "Я готовлю картофель."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Kartoffel",
+      "translation": "картофель",
+      "category": "Еда и напитки",
+      "plural": "die Kartoffeln",
+      "example": "Ich koche Kartoffeln.",
+      "exampleTranslation": "Я готовлю картофель."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "tomato",
+      "translation": "помидор",
+      "category": "Еда и напитки",
+      "example": "The tomato is red.",
+      "exampleTranslation": "Помидор красный."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Tomate",
+      "translation": "помидор",
+      "category": "Еда и напитки",
+      "plural": "die Tomaten",
+      "example": "Die Tomate ist rot.",
+      "exampleTranslation": "Помидор красный."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "cucumber",
+      "translation": "огурец",
+      "category": "Еда и напитки",
+      "example": "I cut the cucumber.",
+      "exampleTranslation": "Я режу огурец."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Gurke",
+      "translation": "огурец",
+      "category": "Еда и напитки",
+      "plural": "die Gurken",
+      "example": "Ich schneide die Gurke.",
+      "exampleTranslation": "Я режу огурец."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "banana",
+      "translation": "банан",
+      "category": "Еда и напитки",
+      "example": "I eat a banana.",
+      "exampleTranslation": "Я ем банан."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Banane",
+      "translation": "банан",
+      "category": "Еда и напитки",
+      "plural": "die Bananen",
+      "example": "Ich esse eine Banane.",
+      "exampleTranslation": "Я ем банан."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "grape",
+      "translation": "виноградина",
+      "category": "Еда и напитки",
+      "example": "These grapes are sweet.",
+      "exampleTranslation": "Этот виноград сладкий."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Weintraube",
+      "translation": "виноградина",
+      "category": "Еда и напитки",
+      "plural": "die Weintrauben",
+      "example": "Diese Weintrauben sind süss.",
+      "exampleTranslation": "Этот виноград сладкий."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "butter",
+      "translation": "сливочное масло",
+      "category": "Еда и напитки",
+      "example": "I put butter on my bread.",
+      "exampleTranslation": "Я намазываю масло на хлеб."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Butter",
+      "translation": "сливочное масло",
+      "category": "Еда и напитки",
+      "example": "Ich streiche Butter aufs Brot.",
+      "exampleTranslation": "Я намазываю масло на хлеб."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "honey",
+      "translation": "мёд",
+      "category": "Еда и напитки",
+      "example": "Honey is sweet.",
+      "exampleTranslation": "Мёд сладкий."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Honig",
+      "translation": "мёд",
+      "category": "Еда и напитки",
+      "example": "Honig ist süss.",
+      "exampleTranslation": "Мёд сладкий."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sock",
+      "translation": "носок",
+      "category": "Одежда",
+      "example": "I lost a sock.",
+      "exampleTranslation": "Я потерял носок."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Socke",
+      "translation": "носок",
+      "category": "Одежда",
+      "plural": "die Socken",
+      "example": "Ich habe eine Socke verloren.",
+      "exampleTranslation": "Я потерял носок."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "hat",
+      "translation": "шляпа",
+      "category": "Одежда",
+      "example": "He wears a hat.",
+      "exampleTranslation": "Он носит шляпу."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Hut",
+      "translation": "шляпа",
+      "category": "Одежда",
+      "plural": "die Hüte",
+      "example": "Er trägt einen Hut.",
+      "exampleTranslation": "Он носит шляпу."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "belt",
+      "translation": "ремень",
+      "category": "Одежда",
+      "example": "My belt is brown.",
+      "exampleTranslation": "Мой ремень коричневый."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Gürtel",
+      "translation": "ремень",
+      "category": "Одежда",
+      "plural": "die Gürtel",
+      "example": "Mein Gürtel ist braun.",
+      "exampleTranslation": "Мой ремень коричневый."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "platform",
+      "translation": "железнодорожная платформа",
+      "category": "Путешествия",
+      "example": "The train leaves from platform two.",
+      "exampleTranslation": "Поезд отправляется со второго пути."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Bahnsteig",
+      "translation": "железнодорожная платформа",
+      "category": "Путешествия",
+      "plural": "die Bahnsteige",
+      "example": "Der Zug fährt von Gleis zwei ab.",
+      "exampleTranslation": "Поезд отправляется со второго пути."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "luggage",
+      "translation": "багаж",
+      "category": "Путешествия",
+      "example": "Where is my luggage?",
+      "exampleTranslation": "Где мой багаж?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Gepäck",
+      "translation": "багаж",
+      "category": "Путешествия",
+      "example": "Wo ist mein Gepäck?",
+      "exampleTranslation": "Где мой багаж?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "destination",
+      "translation": "место назначения",
+      "category": "Путешествия",
+      "example": "What is your destination?",
+      "exampleTranslation": "Куда ты едешь?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Reiseziel",
+      "translation": "место назначения",
+      "category": "Путешествия",
+      "plural": "die Reiseziele",
+      "example": "Was ist dein Reiseziel?",
+      "exampleTranslation": "Куда ты едешь?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "departure",
+      "translation": "отправление",
+      "category": "Путешествия",
+      "example": "Check the departure time.",
+      "exampleTranslation": "Проверь время отправления."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Abfahrt",
+      "translation": "отправление",
+      "category": "Путешествия",
+      "plural": "die Abfahrten",
+      "example": "Prüfe die Abfahrtszeit.",
+      "exampleTranslation": "Проверь время отправления."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "arrival",
+      "translation": "прибытие",
+      "category": "Путешествия",
+      "example": "We are waiting for their arrival.",
+      "exampleTranslation": "Мы ждём их прибытия."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Ankunft",
+      "translation": "прибытие",
+      "category": "Путешествия",
+      "plural": "die Ankünfte",
+      "example": "Wir warten auf ihre Ankunft.",
+      "exampleTranslation": "Мы ждём их прибытия."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "crossing",
+      "translation": "переход",
+      "category": "Путешествия",
+      "example": "Use the pedestrian crossing.",
+      "exampleTranslation": "Воспользуйся пешеходным переходом."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Übergang",
+      "translation": "переход",
+      "category": "Путешествия",
+      "plural": "die Übergänge",
+      "example": "Benutze den Fussgängerübergang.",
+      "exampleTranslation": "Воспользуйся пешеходным переходом."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "discount",
+      "translation": "скидка",
+      "category": "Покупки",
+      "example": "Is there a discount?",
+      "exampleTranslation": "Есть скидка?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Rabatt",
+      "translation": "скидка",
+      "category": "Покупки",
+      "plural": "die Rabatte",
+      "example": "Gibt es einen Rabatt?",
+      "exampleTranslation": "Есть скидка?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "change",
+      "translation": "сдача",
+      "category": "Покупки",
+      "example": "Keep the change.",
+      "exampleTranslation": "Оставьте сдачу себе."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Wechselgeld",
+      "translation": "сдача",
+      "category": "Покупки",
+      "example": "Behalten Sie das Wechselgeld.",
+      "exampleTranslation": "Оставьте сдачу себе."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "refund",
+      "translation": "возврат денег",
+      "category": "Покупки",
+      "example": "I asked for a refund.",
+      "exampleTranslation": "Я попросил вернуть деньги."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Rückerstattung",
+      "translation": "возврат денег",
+      "category": "Покупки",
+      "plural": "die Rückerstattungen",
+      "example": "Ich habe um eine Rückerstattung gebeten.",
+      "exampleTranslation": "Я попросил вернуть деньги."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "size",
+      "translation": "размер",
+      "category": "Покупки",
+      "example": "Do you have my size?",
+      "exampleTranslation": "У вас есть мой размер?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Grösse",
+      "translation": "размер",
+      "category": "Покупки",
+      "plural": "die Grössen",
+      "example": "Haben Sie meine Grösse?",
+      "exampleTranslation": "У вас есть мой размер?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "colleague",
+      "translation": "коллега",
+      "category": "Работа",
+      "example": "My colleague helps me.",
+      "exampleTranslation": "Мой коллега помогает мне."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Kollege",
+      "translation": "коллега",
+      "category": "Работа",
+      "plural": "die Kollegen",
+      "example": "Mein Kollege hilft mir.",
+      "exampleTranslation": "Мой коллега помогает мне."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "shift",
+      "translation": "рабочая смена",
+      "category": "Работа",
+      "example": "My shift starts at six.",
+      "exampleTranslation": "Моя смена начинается в шесть."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Schicht",
+      "translation": "рабочая смена",
+      "category": "Работа",
+      "plural": "die Schichten",
+      "example": "Meine Schicht beginnt um sechs.",
+      "exampleTranslation": "Моя смена начинается в шесть."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "break",
+      "translation": "перерыв",
+      "category": "Работа",
+      "example": "We need a short break.",
+      "exampleTranslation": "Нам нужен короткий перерыв."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Pause",
+      "translation": "перерыв",
+      "category": "Работа",
+      "plural": "die Pausen",
+      "example": "Wir brauchen eine kurze Pause.",
+      "exampleTranslation": "Нам нужен короткий перерыв."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "salary",
+      "translation": "зарплата",
+      "category": "Работа",
+      "example": "When do I receive my salary?",
+      "exampleTranslation": "Когда я получу зарплату?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Gehalt",
+      "translation": "зарплата",
+      "category": "Работа",
+      "plural": "die Gehälter",
+      "example": "Wann bekomme ich mein Gehalt?",
+      "exampleTranslation": "Когда я получу зарплату?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "cough",
+      "translation": "кашель",
+      "category": "Здоровье",
+      "example": "I have a cough.",
+      "exampleTranslation": "У меня кашель."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Husten",
+      "translation": "кашель",
+      "category": "Здоровье",
+      "example": "Ich habe Husten.",
+      "exampleTranslation": "У меня кашель."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "fever",
+      "translation": "повышенная температура",
+      "category": "Здоровье",
+      "example": "She has a fever.",
+      "exampleTranslation": "У неё температура."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Fieber",
+      "translation": "повышенная температура",
+      "category": "Здоровье",
+      "example": "Sie hat Fieber.",
+      "exampleTranslation": "У неё температура."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "bandage",
+      "translation": "повязка",
+      "category": "Здоровье",
+      "example": "Change the bandage.",
+      "exampleTranslation": "Смени повязку."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Verband",
+      "translation": "повязка",
+      "category": "Здоровье",
+      "plural": "die Verbände",
+      "example": "Wechsle den Verband.",
+      "exampleTranslation": "Смени повязку."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "symptom",
+      "translation": "симптом",
+      "category": "Здоровье",
+      "example": "Describe your symptoms.",
+      "exampleTranslation": "Опиши свои симптомы."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Symptom",
+      "translation": "симптом",
+      "category": "Здоровье",
+      "plural": "die Symptome",
+      "example": "Beschreibe deine Symptome.",
+      "exampleTranslation": "Опиши свои симптомы."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "rent",
+      "translation": "арендная плата",
+      "category": "Дом и быт",
+      "example": "The rent is expensive.",
+      "exampleTranslation": "Аренда дорогая."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Miete",
+      "translation": "арендная плата",
+      "category": "Дом и быт",
+      "plural": "die Mieten",
+      "example": "Die Miete ist teuer.",
+      "exampleTranslation": "Аренда дорогая."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "landlord",
+      "translation": "арендодатель",
+      "category": "Дом и быт",
+      "example": "Call the landlord.",
+      "exampleTranslation": "Позвони арендодателю."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Vermieter",
+      "translation": "арендодатель",
+      "category": "Дом и быт",
+      "plural": "die Vermieter",
+      "example": "Ruf den Vermieter an.",
+      "exampleTranslation": "Позвони арендодателю."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "application",
+      "translation": "заявление о приёме на работу",
+      "category": "Работа",
+      "example": "I sent my application yesterday.",
+      "exampleTranslation": "Я вчера отправил заявление."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Bewerbung",
+      "translation": "заявление о приёме на работу",
+      "category": "Работа",
+      "plural": "die Bewerbungen",
+      "example": "Ich habe meine Bewerbung gestern geschickt.",
+      "exampleTranslation": "Я вчера отправил заявление."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "qualification",
+      "translation": "квалификация",
+      "category": "Работа",
+      "example": "This job requires qualifications.",
+      "exampleTranslation": "Эта работа требует квалификации."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Qualifikation",
+      "translation": "квалификация",
+      "category": "Работа",
+      "plural": "die Qualifikationen",
+      "example": "Diese Stelle erfordert Qualifikationen.",
+      "exampleTranslation": "Эта работа требует квалификации."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "deadline",
+      "translation": "крайний срок",
+      "category": "Работа",
+      "example": "We must meet the deadline.",
+      "exampleTranslation": "Мы должны уложиться в срок."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Frist",
+      "translation": "крайний срок",
+      "category": "Работа",
+      "plural": "die Fristen",
+      "example": "Wir müssen die Frist einhalten.",
+      "exampleTranslation": "Мы должны уложиться в срок."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "task",
+      "translation": "задача",
+      "category": "Работа",
+      "example": "I completed the task.",
+      "exampleTranslation": "Я выполнил задачу."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Aufgabe",
+      "translation": "задача",
+      "category": "Работа",
+      "plural": "die Aufgaben",
+      "example": "Ich habe die Aufgabe erledigt.",
+      "exampleTranslation": "Я выполнил задачу."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "instruction",
+      "translation": "указание",
+      "category": "Работа",
+      "example": "Follow the instructions.",
+      "exampleTranslation": "Следуй указаниям."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Anweisung",
+      "translation": "указание",
+      "category": "Работа",
+      "plural": "die Anweisungen",
+      "example": "Befolge die Anweisungen.",
+      "exampleTranslation": "Следуй указаниям."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "maintenance",
+      "translation": "техническое обслуживание",
+      "category": "Работа",
+      "example": "Regular maintenance prevents problems.",
+      "exampleTranslation": "Регулярное обслуживание предотвращает проблемы."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Instandhaltung",
+      "translation": "техническое обслуживание",
+      "category": "Работа",
+      "example": "Regelmässige Instandhaltung verhindert Probleme.",
+      "exampleTranslation": "Регулярное обслуживание предотвращает проблемы."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "fault",
+      "translation": "неисправность",
+      "category": "Технологии",
+      "example": "We found a fault in the device.",
+      "exampleTranslation": "Мы нашли неисправность в устройстве."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "der Defekt",
+      "translation": "неисправность",
+      "category": "Технологии",
+      "plural": "die Defekte",
+      "example": "Wir haben einen Defekt am Gerät gefunden.",
+      "exampleTranslation": "Мы нашли неисправность в устройстве."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "connection",
+      "translation": "соединение",
+      "category": "Технологии",
+      "example": "Check the connection.",
+      "exampleTranslation": "Проверь соединение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Verbindung",
+      "translation": "соединение",
+      "category": "Технологии",
+      "plural": "die Verbindungen",
+      "example": "Prüfe die Verbindung.",
+      "exampleTranslation": "Проверь соединение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "replacement",
+      "translation": "замена",
+      "category": "Технологии",
+      "example": "We need a replacement.",
+      "exampleTranslation": "Нам нужна замена."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "der Ersatz",
+      "translation": "замена",
+      "category": "Технологии",
+      "example": "Wir brauchen Ersatz.",
+      "exampleTranslation": "Нам нужна замена."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "equipment",
+      "translation": "оборудование",
+      "category": "Технологии",
+      "example": "The equipment is ready.",
+      "exampleTranslation": "Оборудование готово."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Ausrüstung",
+      "translation": "оборудование",
+      "category": "Технологии",
+      "plural": "die Ausrüstungen",
+      "example": "Die Ausrüstung ist bereit.",
+      "exampleTranslation": "Оборудование готово."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "permission",
+      "translation": "разрешение",
+      "category": "Документы и право",
+      "example": "You need permission.",
+      "exampleTranslation": "Тебе нужно разрешение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Erlaubnis",
+      "translation": "разрешение",
+      "category": "Документы и право",
+      "plural": "die Erlaubnisse",
+      "example": "Du brauchst eine Erlaubnis.",
+      "exampleTranslation": "Тебе нужно разрешение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "confirmation",
+      "translation": "подтверждение",
+      "category": "Документы и право",
+      "example": "I received a confirmation.",
+      "exampleTranslation": "Я получил подтверждение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Bestätigung",
+      "translation": "подтверждение",
+      "category": "Документы и право",
+      "plural": "die Bestätigungen",
+      "example": "Ich habe eine Bestätigung erhalten.",
+      "exampleTranslation": "Я получил подтверждение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "insurance",
+      "translation": "страхование",
+      "category": "Документы и право",
+      "example": "Check your insurance.",
+      "exampleTranslation": "Проверь свою страховку."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Versicherung",
+      "translation": "страхование",
+      "category": "Документы и право",
+      "plural": "die Versicherungen",
+      "example": "Prüfe deine Versicherung.",
+      "exampleTranslation": "Проверь свою страховку."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "evidence",
+      "translation": "подтверждающий документ",
+      "category": "Документы и право",
+      "example": "Please provide proof of payment.",
+      "exampleTranslation": "Пожалуйста, предоставьте подтверждение оплаты."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "der Nachweis",
+      "translation": "подтверждающий документ",
+      "category": "Документы и право",
+      "plural": "die Nachweise",
+      "example": "Bitte reichen Sie einen Zahlungsnachweis ein.",
+      "exampleTranslation": "Пожалуйста, предоставьте подтверждение оплаты."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "misunderstanding",
+      "translation": "недоразумение",
+      "category": "Общение",
+      "example": "It was a misunderstanding.",
+      "exampleTranslation": "Это было недоразумение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "das Missverständnis",
+      "translation": "недоразумение",
+      "category": "Общение",
+      "plural": "die Missverständnisse",
+      "example": "Es war ein Missverständnis.",
+      "exampleTranslation": "Это было недоразумение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "suggestion",
+      "translation": "предложение",
+      "category": "Общение",
+      "example": "I have a suggestion.",
+      "exampleTranslation": "У меня есть предложение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "der Vorschlag",
+      "translation": "предложение",
+      "category": "Общение",
+      "plural": "die Vorschläge",
+      "example": "Ich habe einen Vorschlag.",
+      "exampleTranslation": "У меня есть предложение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "opinion",
+      "translation": "мнение",
+      "category": "Общение",
+      "example": "What is your opinion?",
+      "exampleTranslation": "Каково твоё мнение?"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Meinung",
+      "translation": "мнение",
+      "category": "Общение",
+      "plural": "die Meinungen",
+      "example": "Was ist deine Meinung?",
+      "exampleTranslation": "Каково твоё мнение?"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "decision",
+      "translation": "решение",
+      "category": "Общение",
+      "example": "That was a difficult decision.",
+      "exampleTranslation": "Это было трудное решение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Entscheidung",
+      "translation": "решение",
+      "category": "Общение",
+      "plural": "die Entscheidungen",
+      "example": "Das war eine schwierige Entscheidung.",
+      "exampleTranslation": "Это было трудное решение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "habit",
+      "translation": "привычка",
+      "category": "Повседневная жизнь",
+      "example": "I want to change my habits.",
+      "exampleTranslation": "Я хочу изменить свои привычки."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Gewohnheit",
+      "translation": "привычка",
+      "category": "Повседневная жизнь",
+      "plural": "die Gewohnheiten",
+      "example": "Ich möchte meine Gewohnheiten ändern.",
+      "exampleTranslation": "Я хочу изменить свои привычки."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "effort",
+      "translation": "усилие",
+      "category": "Повседневная жизнь",
+      "example": "It takes a lot of effort.",
+      "exampleTranslation": "Это требует больших усилий."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Anstrengung",
+      "translation": "усилие",
+      "category": "Повседневная жизнь",
+      "plural": "die Anstrengungen",
+      "example": "Es erfordert viel Anstrengung.",
+      "exampleTranslation": "Это требует больших усилий."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "implementation",
+      "translation": "реализация",
+      "category": "Работа",
+      "example": "The implementation took months.",
+      "exampleTranslation": "Реализация заняла месяцы."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Umsetzung",
+      "translation": "реализация",
+      "category": "Работа",
+      "plural": "die Umsetzungen",
+      "example": "Die Umsetzung dauerte Monate.",
+      "exampleTranslation": "Реализация заняла месяцы."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "framework",
+      "translation": "рамки",
+      "category": "Работа",
+      "example": "We work within a legal framework.",
+      "exampleTranslation": "Мы работаем в правовых рамках."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Rahmen",
+      "translation": "рамки",
+      "category": "Работа",
+      "plural": "die Rahmen",
+      "example": "Wir arbeiten in einem rechtlichen Rahmen.",
+      "exampleTranslation": "Мы работаем в правовых рамках."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "efficiency",
+      "translation": "эффективность",
+      "category": "Работа",
+      "example": "We improved efficiency.",
+      "exampleTranslation": "Мы повысили эффективность."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Effizienz",
+      "translation": "эффективность",
+      "category": "Работа",
+      "example": "Wir haben die Effizienz verbessert.",
+      "exampleTranslation": "Мы повысили эффективность."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "workload",
+      "translation": "рабочая нагрузка",
+      "category": "Работа",
+      "example": "The workload has increased.",
+      "exampleTranslation": "Рабочая нагрузка выросла."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Arbeitsbelastung",
+      "translation": "рабочая нагрузка",
+      "category": "Работа",
+      "plural": "die Arbeitsbelastungen",
+      "example": "Die Arbeitsbelastung ist gestiegen.",
+      "exampleTranslation": "Рабочая нагрузка выросла."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "compliance",
+      "translation": "соблюдение",
+      "category": "Работа",
+      "example": "Compliance with rules is essential.",
+      "exampleTranslation": "Соблюдение правил необходимо."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Einhaltung",
+      "translation": "соблюдение",
+      "category": "Работа",
+      "example": "Die Einhaltung der Regeln ist wesentlich.",
+      "exampleTranslation": "Соблюдение правил необходимо."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "vulnerability",
+      "translation": "уязвимость",
+      "category": "Технологии",
+      "example": "The update fixes a vulnerability.",
+      "exampleTranslation": "Обновление устраняет уязвимость."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Schwachstelle",
+      "translation": "уязвимость",
+      "category": "Технологии",
+      "plural": "die Schwachstellen",
+      "example": "Das Update behebt eine Schwachstelle.",
+      "exampleTranslation": "Обновление устраняет уязвимость."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "redundancy",
+      "translation": "резервирование",
+      "category": "Технологии",
+      "example": "Redundancy improves reliability.",
+      "exampleTranslation": "Резервирование повышает надёжность."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Redundanz",
+      "translation": "резервирование",
+      "category": "Технологии",
+      "plural": "die Redundanzen",
+      "example": "Redundanz erhöht die Zuverlässigkeit.",
+      "exampleTranslation": "Резервирование повышает надёжность."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "outage",
+      "translation": "сбой",
+      "category": "Технологии",
+      "example": "The outage affected many users.",
+      "exampleTranslation": "Сбой затронул многих пользователей."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Ausfall",
+      "translation": "сбой",
+      "category": "Технологии",
+      "plural": "die Ausfälle",
+      "example": "Der Ausfall betraf viele Nutzer.",
+      "exampleTranslation": "Сбой затронул многих пользователей."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "compatibility",
+      "translation": "совместимость",
+      "category": "Технологии",
+      "example": "Check compatibility before installation.",
+      "exampleTranslation": "Проверь совместимость перед установкой."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Kompatibilität",
+      "translation": "совместимость",
+      "category": "Технологии",
+      "example": "Prüfe die Kompatibilität vor der Installation.",
+      "exampleTranslation": "Проверь совместимость перед установкой."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "liability",
+      "translation": "юридическая ответственность",
+      "category": "Документы и право",
+      "example": "The contract limits liability.",
+      "exampleTranslation": "Договор ограничивает ответственность."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Haftung",
+      "translation": "юридическая ответственность",
+      "category": "Документы и право",
+      "example": "Der Vertrag begrenzt die Haftung.",
+      "exampleTranslation": "Договор ограничивает ответственность."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "entitlement",
+      "translation": "право на получение",
+      "category": "Документы и право",
+      "example": "Check your entitlement to benefits.",
+      "exampleTranslation": "Проверь своё право на пособия."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Anspruch",
+      "translation": "право на получение",
+      "category": "Документы и право",
+      "plural": "die Ansprüche",
+      "example": "Prüfe deinen Anspruch auf Leistungen.",
+      "exampleTranslation": "Проверь своё право на пособия."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "reimbursement",
+      "translation": "возмещение расходов",
+      "category": "Документы и право",
+      "example": "We requested reimbursement.",
+      "exampleTranslation": "Мы запросили возмещение расходов."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Kostenerstattung",
+      "translation": "возмещение расходов",
+      "category": "Документы и право",
+      "plural": "die Kostenerstattungen",
+      "example": "Wir haben eine Kostenerstattung beantragt.",
+      "exampleTranslation": "Мы запросили возмещение расходов."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "obligation",
+      "translation": "обязательство",
+      "category": "Документы и право",
+      "example": "You must fulfil your obligations.",
+      "exampleTranslation": "Ты должен выполнять свои обязательства."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Verpflichtung",
+      "translation": "обязательство",
+      "category": "Документы и право",
+      "plural": "die Verpflichtungen",
+      "example": "Du musst deine Verpflichtungen erfüllen.",
+      "exampleTranslation": "Ты должен выполнять свои обязательства."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "assertion",
+      "translation": "утверждение",
+      "category": "Общение",
+      "example": "The assertion lacks evidence.",
+      "exampleTranslation": "Для утверждения нет доказательств."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Behauptung",
+      "translation": "утверждение",
+      "category": "Общение",
+      "plural": "die Behauptungen",
+      "example": "Für die Behauptung fehlen Belege.",
+      "exampleTranslation": "Для утверждения нет доказательств."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "compromise",
+      "translation": "компромисс",
+      "category": "Общение",
+      "example": "Both sides accepted a compromise.",
+      "exampleTranslation": "Обе стороны приняли компромисс."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Kompromiss",
+      "translation": "компромисс",
+      "category": "Общение",
+      "plural": "die Kompromisse",
+      "example": "Beide Seiten akzeptierten einen Kompromiss.",
+      "exampleTranslation": "Обе стороны приняли компромисс."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "perspective",
+      "translation": "точка зрения",
+      "category": "Общение",
+      "example": "Consider another perspective.",
+      "exampleTranslation": "Рассмотри другую точку зрения."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Sichtweise",
+      "translation": "точка зрения",
+      "category": "Общение",
+      "plural": "die Sichtweisen",
+      "example": "Berücksichtige eine andere Sichtweise.",
+      "exampleTranslation": "Рассмотри другую точку зрения."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "consensus",
+      "translation": "согласие",
+      "category": "Общение",
+      "example": "We reached a consensus.",
+      "exampleTranslation": "Мы достигли согласия."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Konsens",
+      "translation": "согласие",
+      "category": "Общение",
+      "example": "Wir haben einen Konsens erreicht.",
+      "exampleTranslation": "Мы достигли согласия."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "trade-off",
+      "translation": "компромисс между целями",
+      "category": "Абстрактные понятия",
+      "example": "There is a trade-off between cost and quality.",
+      "exampleTranslation": "Есть противоречие между стоимостью и качеством."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Zielkonflikt",
+      "translation": "компромисс между целями",
+      "category": "Абстрактные понятия",
+      "plural": "die Zielkonflikte",
+      "example": "Es gibt einen Zielkonflikt zwischen Kosten und Qualität.",
+      "exampleTranslation": "Есть противоречие между стоимостью и качеством."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "threshold",
+      "translation": "пороговое значение",
+      "category": "Абстрактные понятия",
+      "example": "The temperature exceeds the threshold.",
+      "exampleTranslation": "Температура превышает пороговое значение."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Schwellenwert",
+      "translation": "пороговое значение",
+      "category": "Абстрактные понятия",
+      "plural": "die Schwellenwerte",
+      "example": "Die Temperatur überschreitet den Schwellenwert.",
+      "exampleTranslation": "Температура превышает пороговое значение."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "scope",
+      "translation": "объём",
+      "category": "Абстрактные понятия",
+      "example": "Define the scope of the project.",
+      "exampleTranslation": "Определи объём проекта."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Umfang",
+      "translation": "объём",
+      "category": "Абстрактные понятия",
+      "plural": "die Umfänge",
+      "example": "Lege den Umfang des Projekts fest.",
+      "exampleTranslation": "Определи объём проекта."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "disparity",
+      "translation": "расхождение",
+      "category": "Абстрактные понятия",
+      "example": "There is a disparity between the figures.",
+      "exampleTranslation": "Между цифрами есть расхождение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Diskrepanz",
+      "translation": "расхождение",
+      "category": "Абстрактные понятия",
+      "plural": "die Diskrepanzen",
+      "example": "Es gibt eine Diskrepanz zwischen den Zahlen.",
+      "exampleTranslation": "Между цифрами есть расхождение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "contingency",
+      "translation": "возможное обстоятельство",
+      "category": "Абстрактные понятия",
+      "example": "We prepared for every contingency.",
+      "exampleTranslation": "Мы подготовились ко всем возможным обстоятельствам."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Eventualität",
+      "translation": "возможное обстоятельство",
+      "category": "Абстрактные понятия",
+      "plural": "die Eventualitäten",
+      "example": "Wir haben uns auf jede Eventualität vorbereitet.",
+      "exampleTranslation": "Мы подготовились ко всем возможным обстоятельствам."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "inference",
+      "translation": "умозаключение",
+      "category": "Абстрактные понятия",
+      "example": "The inference is based on limited data.",
+      "exampleTranslation": "Вывод основан на ограниченных данных."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Schlussfolgerung",
+      "translation": "умозаключение",
+      "category": "Абстрактные понятия",
+      "plural": "die Schlussfolgerungen",
+      "example": "Die Schlussfolgerung basiert auf begrenzten Daten.",
+      "exampleTranslation": "Вывод основан на ограниченных данных."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "plausibility",
+      "translation": "правдоподобие",
+      "category": "Абстрактные понятия",
+      "example": "We question the plausibility of the explanation.",
+      "exampleTranslation": "Мы сомневаемся в правдоподобии объяснения."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Plausibilität",
+      "translation": "правдоподобие",
+      "category": "Абстрактные понятия",
+      "example": "Wir bezweifeln die Plausibilität der Erklärung.",
+      "exampleTranslation": "Мы сомневаемся в правдоподобии объяснения."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "interdependence",
+      "translation": "взаимозависимость",
+      "category": "Абстрактные понятия",
+      "example": "The study examines the interdependence of these factors.",
+      "exampleTranslation": "Исследование изучает взаимосвязь этих факторов."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Wechselwirkung",
+      "translation": "взаимозависимость",
+      "category": "Абстрактные понятия",
+      "plural": "die Wechselwirkungen",
+      "example": "Die Studie untersucht die Wechselwirkung dieser Faktoren.",
+      "exampleTranslation": "Исследование изучает взаимосвязь этих факторов."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "resilience",
+      "translation": "устойчивость",
+      "category": "Абстрактные понятия",
+      "example": "Resilience matters in difficult circumstances.",
+      "exampleTranslation": "Устойчивость важна в трудных обстоятельствах."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Widerstandsfähigkeit",
+      "translation": "устойчивость",
+      "category": "Абстрактные понятия",
+      "example": "Widerstandsfähigkeit ist in schwierigen Situationen wichtig.",
+      "exampleTranslation": "Устойчивость важна в трудных обстоятельствах."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "viability",
+      "translation": "жизнеспособность",
+      "category": "Абстрактные понятия",
+      "example": "We assessed the viability of the proposal.",
+      "exampleTranslation": "Мы оценили жизнеспособность предложения."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Tragfähigkeit",
+      "translation": "жизнеспособность",
+      "category": "Абстрактные понятия",
+      "example": "Wir haben die Tragfähigkeit des Vorschlags geprüft.",
+      "exampleTranslation": "Мы оценили жизнеспособность предложения."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "inconsistency",
+      "translation": "противоречивость",
+      "category": "Абстрактные понятия",
+      "example": "The report reveals an inconsistency.",
+      "exampleTranslation": "Отчёт выявляет противоречивость."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Widersprüchlichkeit",
+      "translation": "противоречивость",
+      "category": "Абстрактные понятия",
+      "example": "Der Bericht zeigt eine Widersprüchlichkeit auf.",
+      "exampleTranslation": "Отчёт выявляет противоречивость."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "prerequisite",
+      "translation": "предварительное условие",
+      "category": "Абстрактные понятия",
+      "example": "Trust is a prerequisite for cooperation.",
+      "exampleTranslation": "Доверие — необходимое условие сотрудничества."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Voraussetzung",
+      "translation": "предварительное условие",
+      "category": "Абстрактные понятия",
+      "plural": "die Voraussetzungen",
+      "example": "Vertrauen ist eine Voraussetzung für Zusammenarbeit.",
+      "exampleTranslation": "Доверие — необходимое условие сотрудничества."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "ramification",
+      "translation": "последствие",
+      "category": "Абстрактные понятия",
+      "example": "Consider the long-term ramifications.",
+      "exampleTranslation": "Учитывай долгосрочные последствия."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "exemption",
+      "translation": "освобождение от обязанности",
+      "category": "Документы и право",
+      "example": "She applied for an exemption.",
+      "exampleTranslation": "Она подала заявление на освобождение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Befreiung",
+      "translation": "освобождение от обязанности",
+      "category": "Документы и право",
+      "plural": "die Befreiungen",
+      "example": "Sie beantragte eine Befreiung.",
+      "exampleTranslation": "Она подала заявление на освобождение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "jurisdiction",
+      "translation": "юрисдикция",
+      "category": "Документы и право",
+      "example": "The matter falls within their jurisdiction.",
+      "exampleTranslation": "Этот вопрос относится к их компетенции."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Zuständigkeit",
+      "translation": "юрисдикция",
+      "category": "Документы и право",
+      "plural": "die Zuständigkeiten",
+      "example": "Die Angelegenheit fällt in ihre Zuständigkeit.",
+      "exampleTranslation": "Этот вопрос относится к их компетенции."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "provision",
+      "translation": "положение закона",
+      "category": "Документы и право",
+      "example": "The provision applies to all applicants.",
+      "exampleTranslation": "Положение распространяется на всех заявителей."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Bestimmung",
+      "translation": "положение закона",
+      "category": "Документы и право",
+      "plural": "die Bestimmungen",
+      "example": "Die Bestimmung gilt für alle Antragsteller.",
+      "exampleTranslation": "Положение распространяется на всех заявителей."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "waiver",
+      "translation": "отказ от права",
+      "category": "Документы и право",
+      "example": "The waiver must be voluntary.",
+      "exampleTranslation": "Отказ должен быть добровольным."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "der Verzicht",
+      "translation": "отказ от права",
+      "category": "Документы и право",
+      "plural": "die Verzichte",
+      "example": "Der Verzicht muss freiwillig sein.",
+      "exampleTranslation": "Отказ должен быть добровольным."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "accountability",
+      "translation": "подотчётность",
+      "category": "Работа",
+      "example": "Accountability requires transparency.",
+      "exampleTranslation": "Подотчётность требует прозрачности."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Rechenschaftspflicht",
+      "translation": "подотчётность",
+      "category": "Работа",
+      "plural": "die Rechenschaftspflichten",
+      "example": "Rechenschaftspflicht erfordert Transparenz.",
+      "exampleTranslation": "Подотчётность требует прозрачности."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "allocation",
+      "translation": "распределение",
+      "category": "Работа",
+      "example": "The allocation of resources is crucial.",
+      "exampleTranslation": "Распределение ресурсов имеет решающее значение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Zuweisung",
+      "translation": "распределение",
+      "category": "Работа",
+      "plural": "die Zuweisungen",
+      "example": "Die Zuweisung von Ressourcen ist entscheidend.",
+      "exampleTranslation": "Распределение ресурсов имеет решающее значение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "detriment",
+      "translation": "ущерб",
+      "category": "Работа",
+      "example": "The change worked to their detriment.",
+      "exampleTranslation": "Изменение пошло им во вред."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "der Nachteil",
+      "translation": "ущерб",
+      "category": "Работа",
+      "plural": "die Nachteile",
+      "example": "Die Änderung wirkte sich zu ihrem Nachteil aus.",
+      "exampleTranslation": "Изменение пошло им во вред."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "rebuttal",
+      "translation": "опровержение",
+      "category": "Общение",
+      "example": "She presented a convincing rebuttal.",
+      "exampleTranslation": "Она представила убедительное опровержение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Widerlegung",
+      "translation": "опровержение",
+      "category": "Общение",
+      "plural": "die Widerlegungen",
+      "example": "Sie legte eine überzeugende Widerlegung vor.",
+      "exampleTranslation": "Она представила убедительное опровержение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "concession",
+      "translation": "уступка",
+      "category": "Общение",
+      "example": "They made a significant concession.",
+      "exampleTranslation": "Они пошли на значительную уступку."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "das Zugeständnis",
+      "translation": "уступка",
+      "category": "Общение",
+      "plural": "die Zugeständnisse",
+      "example": "Sie machten ein bedeutendes Zugeständnis.",
+      "exampleTranslation": "Они пошли на значительную уступку."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "nuance",
+      "translation": "оттенок смысла",
+      "category": "Общение",
+      "example": "Pay attention to the nuances.",
+      "exampleTranslation": "Обращай внимание на оттенки смысла."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Nuance",
+      "translation": "оттенок смысла",
+      "category": "Общение",
+      "plural": "die Nuancen",
+      "example": "Achte auf die Nuancen.",
+      "exampleTranslation": "Обращай внимание на оттенки смысла."
     }
   ]
 }
