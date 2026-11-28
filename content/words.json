@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "words": [
     {
       "language": "en",
@@ -190,6 +190,431 @@
       "category": "analysis",
       "example": "Berücksichtige die langfristigen Auswirkungen.",
       "exampleTranslation": "Учитывай долгосрочные последствия."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "spoon",
+      "translation": "ложка",
+      "example": "Use a spoon.",
+      "exampleTranslation": "Используй ложку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Löffel",
+      "translation": "ложка",
+      "plural": "die Löffel",
+      "example": "Benutze einen Löffel.",
+      "exampleTranslation": "Используй ложку."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "fork",
+      "translation": "вилка",
+      "example": "I need a fork.",
+      "exampleTranslation": "Мне нужна вилка."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Gabel",
+      "translation": "вилка",
+      "plural": "die Gabeln",
+      "example": "Ich brauche eine Gabel.",
+      "exampleTranslation": "Мне нужна вилка."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "knife",
+      "translation": "нож",
+      "example": "The knife is sharp.",
+      "exampleTranslation": "Нож острый."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Messer",
+      "translation": "нож",
+      "plural": "die Messer",
+      "example": "Das Messer ist scharf.",
+      "exampleTranslation": "Нож острый."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "mirror",
+      "translation": "зеркало",
+      "example": "Look in the mirror.",
+      "exampleTranslation": "Посмотри в зеркало."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Spiegel",
+      "translation": "зеркало",
+      "plural": "die Spiegel",
+      "example": "Schau in den Spiegel.",
+      "exampleTranslation": "Посмотри в зеркало."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "towel",
+      "translation": "полотенце",
+      "example": "The towel is dry.",
+      "exampleTranslation": "Полотенце сухое."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Handtuch",
+      "translation": "полотенце",
+      "plural": "die Handtücher",
+      "example": "Das Handtuch ist trocken.",
+      "exampleTranslation": "Полотенце сухое."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "envelope",
+      "translation": "конверт",
+      "example": "Put the letter in the envelope.",
+      "exampleTranslation": "Положи письмо в конверт."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Umschlag",
+      "translation": "конверт",
+      "plural": "die Umschläge",
+      "example": "Steck den Brief in den Umschlag.",
+      "exampleTranslation": "Положи письмо в конверт."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "delay",
+      "translation": "опоздание",
+      "example": "The train has a delay.",
+      "exampleTranslation": "Поезд опаздывает."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Verspätung",
+      "translation": "опоздание",
+      "plural": "die Verspätungen",
+      "example": "Der Zug hat Verspätung.",
+      "exampleTranslation": "Поезд опаздывает."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "entrance",
+      "translation": "вход",
+      "example": "Wait at the entrance.",
+      "exampleTranslation": "Подожди у входа."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Eingang",
+      "translation": "вход",
+      "plural": "die Eingänge",
+      "example": "Warte am Eingang.",
+      "exampleTranslation": "Подожди у входа."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "exit",
+      "translation": "выход",
+      "example": "Where is the exit?",
+      "exampleTranslation": "Где выход?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Ausgang",
+      "translation": "выход",
+      "plural": "die Ausgänge",
+      "example": "Wo ist der Ausgang?",
+      "exampleTranslation": "Где выход?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "neighbour",
+      "translation": "сосед",
+      "example": "My neighbour is friendly.",
+      "exampleTranslation": "Мой сосед дружелюбный."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Nachbar",
+      "translation": "сосед",
+      "plural": "die Nachbarn",
+      "example": "Mein Nachbar ist freundlich.",
+      "exampleTranslation": "Мой сосед дружелюбный."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "agreement",
+      "translation": "договорённость",
+      "example": "We reached an agreement.",
+      "exampleTranslation": "Мы достигли договорённости."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Vereinbarung",
+      "translation": "договорённость",
+      "plural": "die Vereinbarungen",
+      "example": "Wir haben eine Vereinbarung getroffen.",
+      "exampleTranslation": "Мы достигли договорённости."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "obstacle",
+      "translation": "препятствие",
+      "example": "We overcame the obstacle.",
+      "exampleTranslation": "Мы преодолели препятствие."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "das Hindernis",
+      "translation": "препятствие",
+      "plural": "die Hindernisse",
+      "example": "Wir haben das Hindernis überwunden.",
+      "exampleTranslation": "Мы преодолели препятствие."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "responsibility",
+      "translation": "ответственность",
+      "example": "She takes responsibility.",
+      "exampleTranslation": "Она берёт на себя ответственность."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Verantwortung",
+      "translation": "ответственность",
+      "plural": null,
+      "example": "Sie übernimmt Verantwortung.",
+      "exampleTranslation": "Она берёт на себя ответственность."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "improvement",
+      "translation": "улучшение",
+      "example": "We noticed an improvement.",
+      "exampleTranslation": "Мы заметили улучшение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Verbesserung",
+      "translation": "улучшение",
+      "plural": "die Verbesserungen",
+      "example": "Wir haben eine Verbesserung bemerkt.",
+      "exampleTranslation": "Мы заметили улучшение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "complaint",
+      "translation": "жалоба",
+      "example": "He filed a complaint.",
+      "exampleTranslation": "Он подал жалобу."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Beschwerde",
+      "translation": "жалоба",
+      "plural": "die Beschwerden",
+      "example": "Er hat eine Beschwerde eingereicht.",
+      "exampleTranslation": "Он подал жалобу."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "shortage",
+      "translation": "нехватка",
+      "example": "There is a shortage of staff.",
+      "exampleTranslation": "Наблюдается нехватка персонала."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Mangel",
+      "translation": "нехватка",
+      "plural": "die Mängel",
+      "example": "Es gibt einen Mangel an Personal.",
+      "exampleTranslation": "Наблюдается нехватка персонала."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "incentive",
+      "translation": "стимул",
+      "example": "This creates an incentive.",
+      "exampleTranslation": "Это создаёт стимул."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "der Anreiz",
+      "translation": "стимул",
+      "plural": "die Anreize",
+      "example": "Das schafft einen Anreiz.",
+      "exampleTranslation": "Это создаёт стимул."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "justification",
+      "translation": "оправдание",
+      "example": "That is not a justification.",
+      "exampleTranslation": "Это не оправдание."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Rechtfertigung",
+      "translation": "оправдание",
+      "plural": "die Rechtfertigungen",
+      "example": "Das ist keine Rechtfertigung.",
+      "exampleTranslation": "Это не оправдание."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "uncertainty",
+      "translation": "неопределённость",
+      "example": "Uncertainty affects decisions.",
+      "exampleTranslation": "Неопределённость влияет на решения."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Unsicherheit",
+      "translation": "неопределённость",
+      "plural": "die Unsicherheiten",
+      "example": "Unsicherheit beeinflusst Entscheidungen.",
+      "exampleTranslation": "Неопределённость влияет на решения."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "consequence",
+      "translation": "последствие",
+      "example": "Consider the consequences.",
+      "exampleTranslation": "Учитывай последствия."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Folge",
+      "translation": "последствие",
+      "plural": "die Folgen",
+      "example": "Berücksichtige die Folgen.",
+      "exampleTranslation": "Учитывай последствия."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "ambiguity",
+      "translation": "двусмысленность",
+      "example": "The wording creates ambiguity.",
+      "exampleTranslation": "Формулировка создаёт двусмысленность."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Mehrdeutigkeit",
+      "translation": "двусмысленность",
+      "plural": "die Mehrdeutigkeiten",
+      "example": "Die Formulierung schafft Mehrdeutigkeit.",
+      "exampleTranslation": "Формулировка создаёт двусмысленность."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "coherence",
+      "translation": "связность",
+      "example": "The argument lacks coherence.",
+      "exampleTranslation": "Аргументации не хватает связности."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Kohärenz",
+      "translation": "связность",
+      "plural": null,
+      "example": "Der Argumentation fehlt die Kohärenz.",
+      "exampleTranslation": "Аргументации не хватает связности."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "discretion",
+      "translation": "усмотрение",
+      "example": "The decision is at your discretion.",
+      "exampleTranslation": "Решение остаётся на твоё усмотрение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "das Ermessen",
+      "translation": "усмотрение",
+      "plural": null,
+      "example": "Die Entscheidung liegt in deinem Ermessen.",
+      "exampleTranslation": "Решение остаётся на твоё усмотрение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "feasibility",
+      "translation": "осуществимость",
+      "example": "We assessed the feasibility.",
+      "exampleTranslation": "Мы оценили осуществимость."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Machbarkeit",
+      "translation": "осуществимость",
+      "plural": null,
+      "example": "Wir haben die Machbarkeit geprüft.",
+      "exampleTranslation": "Мы оценили осуществимость."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "prevalence",
+      "translation": "распространённость",
+      "example": "The study examines its prevalence.",
+      "exampleTranslation": "Исследование изучает его распространённость."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Verbreitung",
+      "translation": "распространённость",
+      "plural": null,
+      "example": "Die Studie untersucht seine Verbreitung.",
+      "exampleTranslation": "Исследование изучает его распространённость."
     }
   ]
 }
