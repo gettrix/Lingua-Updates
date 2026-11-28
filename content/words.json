@@ -1,0 +1,195 @@
+{
+  "revision": 1,
+  "words": [
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "kitchen",
+      "translation": "кухня",
+      "category": "home",
+      "example": "The kitchen is small.",
+      "exampleTranslation": "Кухня маленькая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Küche",
+      "translation": "кухня",
+      "plural": "die Küchen",
+      "category": "home",
+      "example": "Die Küche ist klein.",
+      "exampleTranslation": "Кухня маленькая."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "window",
+      "translation": "окно",
+      "category": "home",
+      "example": "Open the window.",
+      "exampleTranslation": "Открой окно."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Fenster",
+      "translation": "окно",
+      "plural": "die Fenster",
+      "category": "home",
+      "example": "Öffne das Fenster.",
+      "exampleTranslation": "Открой окно."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "appointment",
+      "translation": "назначенная встреча",
+      "category": "daily",
+      "example": "I have an appointment tomorrow.",
+      "exampleTranslation": "У меня завтра назначена встреча."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Termin",
+      "translation": "назначенная встреча",
+      "plural": "die Termine",
+      "category": "daily",
+      "example": "Ich habe morgen einen Termin.",
+      "exampleTranslation": "У меня завтра назначена встреча."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "receipt",
+      "translation": "квитанция",
+      "category": "shopping",
+      "example": "Keep the receipt.",
+      "exampleTranslation": "Сохрани квитанцию."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Quittung",
+      "translation": "квитанция",
+      "plural": "die Quittungen",
+      "category": "shopping",
+      "example": "Bewahre die Quittung auf.",
+      "exampleTranslation": "Сохрани квитанцию."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "requirement",
+      "translation": "требование",
+      "category": "work",
+      "example": "This is an important requirement.",
+      "exampleTranslation": "Это важное требование."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Anforderung",
+      "translation": "требование",
+      "plural": "die Anforderungen",
+      "category": "work",
+      "example": "Das ist eine wichtige Anforderung.",
+      "exampleTranslation": "Это важное требование."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "reliability",
+      "translation": "надёжность",
+      "category": "work",
+      "example": "Reliability is important.",
+      "exampleTranslation": "Надёжность важна."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Zuverlässigkeit",
+      "translation": "надёжность",
+      "plural": null,
+      "category": "work",
+      "example": "Zuverlässigkeit ist wichtig.",
+      "exampleTranslation": "Надёжность важна."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "constraint",
+      "translation": "ограничение",
+      "category": "work",
+      "example": "We must consider this constraint.",
+      "exampleTranslation": "Мы должны учитывать это ограничение."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Einschränkung",
+      "translation": "ограничение",
+      "plural": "die Einschränkungen",
+      "category": "work",
+      "example": "Wir müssen diese Einschränkung berücksichtigen.",
+      "exampleTranslation": "Мы должны учитывать это ограничение."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "assessment",
+      "translation": "оценка",
+      "category": "work",
+      "example": "The assessment was fair.",
+      "exampleTranslation": "Оценка была справедливой."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Beurteilung",
+      "translation": "оценка",
+      "plural": "die Beurteilungen",
+      "category": "work",
+      "example": "Die Beurteilung war fair.",
+      "exampleTranslation": "Оценка была справедливой."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "discrepancy",
+      "translation": "расхождение",
+      "category": "analysis",
+      "example": "We noticed a discrepancy in the figures.",
+      "exampleTranslation": "Мы заметили расхождение в цифрах."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Abweichung",
+      "translation": "расхождение",
+      "plural": "die Abweichungen",
+      "category": "analysis",
+      "example": "Wir haben eine Abweichung in den Zahlen festgestellt.",
+      "exampleTranslation": "Мы заметили расхождение в цифрах."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "implication",
+      "translation": "последствие",
+      "category": "analysis",
+      "example": "Consider the long-term implications.",
+      "exampleTranslation": "Учитывай долгосрочные последствия."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "die Auswirkung",
+      "translation": "последствие",
+      "plural": "die Auswirkungen",
+      "category": "analysis",
+      "example": "Berücksichtige die langfristigen Auswirkungen.",
+      "exampleTranslation": "Учитывай долгосрочные последствия."
+    }
+  ]
+}
