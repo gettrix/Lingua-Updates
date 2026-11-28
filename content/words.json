@@ -1,5 +1,5 @@
 {
-  "revision": 3,
+  "revision": 4,
   "words": [
     {
       "language": "en",
@@ -1000,8 +1000,8 @@
       "term": "platform",
       "translation": "железнодорожная платформа",
       "category": "Путешествия",
-      "example": "The train leaves from platform two.",
-      "exampleTranslation": "Поезд отправляется со второго пути."
+      "example": "Wait on the platform.",
+      "exampleTranslation": "Подожди на платформе."
     },
     {
       "language": "de",
@@ -1010,8 +1010,8 @@
       "translation": "железнодорожная платформа",
       "category": "Путешествия",
       "plural": "die Bahnsteige",
-      "example": "Der Zug fährt von Gleis zwei ab.",
-      "exampleTranslation": "Поезд отправляется со второго пути."
+      "example": "Warte auf dem Bahnsteig.",
+      "exampleTranslation": "Подожди на платформе."
     },
     {
       "language": "en",
@@ -1094,8 +1094,8 @@
       "term": "crossing",
       "translation": "переход",
       "category": "Путешествия",
-      "example": "Use the pedestrian crossing.",
-      "exampleTranslation": "Воспользуйся пешеходным переходом."
+      "example": "The crossing is ahead.",
+      "exampleTranslation": "Переход впереди."
     },
     {
       "language": "de",
@@ -1104,8 +1104,8 @@
       "translation": "переход",
       "category": "Путешествия",
       "plural": "die Übergänge",
-      "example": "Benutze den Fussgängerübergang.",
-      "exampleTranslation": "Воспользуйся пешеходным переходом."
+      "example": "Der Übergang ist dort vorne.",
+      "exampleTranslation": "Переход впереди."
     },
     {
       "language": "en",
@@ -2488,6 +2488,1006 @@
       "plural": "die Nuancen",
       "example": "Achte auf die Nuancen.",
       "exampleTranslation": "Обращай внимание на оттенки смысла."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "bring",
+      "translation": "приносить",
+      "category": "Глаголы",
+      "verbForms": "brought, brought",
+      "example": "Bring me a glass of water.",
+      "exampleTranslation": "Принеси мне стакан воды."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "bringen",
+      "translation": "приносить",
+      "category": "Глаголы",
+      "verbForms": "bringt, brachte, hat gebracht",
+      "example": "Bring mir ein Glas Wasser.",
+      "exampleTranslation": "Принеси мне стакан воды."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "take",
+      "translation": "брать",
+      "category": "Глаголы",
+      "verbForms": "took, taken",
+      "example": "Take your bag.",
+      "exampleTranslation": "Возьми свою сумку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "nehmen",
+      "translation": "брать",
+      "category": "Глаголы",
+      "verbForms": "nimmt, nahm, hat genommen",
+      "example": "Nimm deine Tasche.",
+      "exampleTranslation": "Возьми свою сумку."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "give",
+      "translation": "давать",
+      "category": "Глаголы",
+      "verbForms": "gave, given",
+      "example": "Give me the key.",
+      "exampleTranslation": "Дай мне ключ."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "geben",
+      "translation": "давать",
+      "category": "Глаголы",
+      "verbForms": "gibt, gab, hat gegeben",
+      "example": "Gib mir den Schlüssel.",
+      "exampleTranslation": "Дай мне ключ."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "find",
+      "translation": "находить",
+      "category": "Глаголы",
+      "verbForms": "found, found",
+      "example": "I cannot find my phone.",
+      "exampleTranslation": "Я не могу найти телефон."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "finden",
+      "translation": "находить",
+      "category": "Глаголы",
+      "verbForms": "findet, fand, hat gefunden",
+      "example": "Ich finde mein Handy nicht.",
+      "exampleTranslation": "Я не могу найти телефон."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "carry",
+      "translation": "нести",
+      "category": "Глаголы",
+      "verbForms": "carried, carried",
+      "example": "He carries a heavy bag.",
+      "exampleTranslation": "Он несёт тяжёлую сумку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "tragen",
+      "translation": "нести",
+      "category": "Глаголы",
+      "verbForms": "trägt, trug, hat getragen",
+      "example": "Er trägt eine schwere Tasche.",
+      "exampleTranslation": "Он несёт тяжёлую сумку."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "wash",
+      "translation": "мыть",
+      "category": "Глаголы",
+      "verbForms": "washed, washed",
+      "example": "Wash your hands.",
+      "exampleTranslation": "Помой руки."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "waschen",
+      "translation": "мыть",
+      "category": "Глаголы",
+      "verbForms": "wäscht, wusch, hat gewaschen",
+      "example": "Wasch deine Hände.",
+      "exampleTranslation": "Помой руки."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sit",
+      "translation": "сидеть",
+      "category": "Глаголы",
+      "verbForms": "sat, sat",
+      "example": "We sit at the table.",
+      "exampleTranslation": "Мы сидим за столом."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "sitzen",
+      "translation": "сидеть",
+      "category": "Глаголы",
+      "verbForms": "sitzt, sass, hat gesessen",
+      "example": "Wir sitzen am Tisch.",
+      "exampleTranslation": "Мы сидим за столом."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "stand",
+      "translation": "стоять",
+      "category": "Глаголы",
+      "verbForms": "stood, stood",
+      "example": "She stands by the door.",
+      "exampleTranslation": "Она стоит у двери."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "stehen",
+      "translation": "стоять",
+      "category": "Глаголы",
+      "verbForms": "steht, stand, hat gestanden",
+      "example": "Sie steht an der Tür.",
+      "exampleTranslation": "Она стоит у двери."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "wear",
+      "translation": "носить одежду",
+      "category": "Глаголы",
+      "verbForms": "wore, worn",
+      "example": "He wears a blue shirt.",
+      "exampleTranslation": "Он носит синюю рубашку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "tragen",
+      "translation": "носить одежду",
+      "category": "Глаголы",
+      "verbForms": "trägt, trug, hat getragen",
+      "example": "Er trägt ein blaues Hemd.",
+      "exampleTranslation": "Он носит синюю рубашку."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "open",
+      "translation": "открывать",
+      "category": "Глаголы",
+      "verbForms": "opened, opened",
+      "example": "Open the window.",
+      "exampleTranslation": "Открой окно."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "öffnen",
+      "translation": "открывать",
+      "category": "Глаголы",
+      "verbForms": "öffnet, öffnete, hat geöffnet",
+      "example": "Öffne das Fenster.",
+      "exampleTranslation": "Открой окно."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "borrow",
+      "translation": "брать взаймы",
+      "category": "Глаголы",
+      "verbForms": "borrowed, borrowed",
+      "example": "Can I borrow your bike?",
+      "exampleTranslation": "Могу я взять твой велосипед?"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "ausleihen",
+      "translation": "брать взаймы",
+      "category": "Глаголы",
+      "verbForms": "leiht aus, lieh aus, hat ausgeliehen",
+      "example": "Kann ich dein Fahrrad ausleihen?",
+      "exampleTranslation": "Могу я взять твой велосипед?"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "lend",
+      "translation": "давать взаймы",
+      "category": "Глаголы",
+      "verbForms": "lent, lent",
+      "example": "They lend tools.",
+      "exampleTranslation": "Они дают инструменты напрокат."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "verleihen",
+      "translation": "давать взаймы",
+      "category": "Глаголы",
+      "verbForms": "verleiht, verlieh, hat verliehen",
+      "example": "Sie verleihen Werkzeuge.",
+      "exampleTranslation": "Они дают инструменты напрокат."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "return",
+      "translation": "возвращать",
+      "category": "Глаголы",
+      "verbForms": "returned, returned",
+      "example": "Return the book tomorrow.",
+      "exampleTranslation": "Верни книгу завтра."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "zurückgeben",
+      "translation": "возвращать",
+      "category": "Глаголы",
+      "verbForms": "gibt zurück, gab zurück, hat zurückgegeben",
+      "example": "Gib das Buch morgen zurück.",
+      "exampleTranslation": "Верни книгу завтра."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "forget",
+      "translation": "забывать",
+      "category": "Глаголы",
+      "verbForms": "forgot, forgotten",
+      "example": "Do not forget your ticket.",
+      "exampleTranslation": "Не забудь билет."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "vergessen",
+      "translation": "забывать",
+      "category": "Глаголы",
+      "verbForms": "vergisst, vergass, hat vergessen",
+      "example": "Vergiss deine Fahrkarte nicht.",
+      "exampleTranslation": "Не забудь билет."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "remember",
+      "translation": "вспоминать",
+      "category": "Глаголы",
+      "verbForms": "remembered, remembered",
+      "example": "I remember the address.",
+      "exampleTranslation": "Я помню адрес."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "sich erinnern",
+      "translation": "вспоминать",
+      "category": "Глаголы",
+      "verbForms": "erinnert sich, erinnerte sich, hat sich erinnert",
+      "example": "Ich erinnere mich an die Adresse.",
+      "exampleTranslation": "Я помню адрес."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "invite",
+      "translation": "приглашать",
+      "category": "Глаголы",
+      "verbForms": "invited, invited",
+      "example": "We invite our friends.",
+      "exampleTranslation": "Мы приглашаем друзей."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "einladen",
+      "translation": "приглашать",
+      "category": "Глаголы",
+      "verbForms": "lädt ein, lud ein, hat eingeladen",
+      "example": "Wir laden unsere Freunde ein.",
+      "exampleTranslation": "Мы приглашаем друзей."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "miss",
+      "translation": "пропускать",
+      "category": "Глаголы",
+      "verbForms": "missed, missed",
+      "example": "I missed the bus.",
+      "exampleTranslation": "Я пропустил автобус."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "verpassen",
+      "translation": "пропускать",
+      "category": "Глаголы",
+      "verbForms": "verpasst, verpasste, hat verpasst",
+      "example": "Ich habe den Bus verpasst.",
+      "exampleTranslation": "Я пропустил автобус."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "cancel",
+      "translation": "отменять",
+      "category": "Глаголы",
+      "verbForms": "cancelled, cancelled",
+      "example": "We cancelled the appointment.",
+      "exampleTranslation": "Мы отменили встречу."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "absagen",
+      "translation": "отменять",
+      "category": "Глаголы",
+      "verbForms": "sagt ab, sagte ab, hat abgesagt",
+      "example": "Wir haben den Termin abgesagt.",
+      "exampleTranslation": "Мы отменили встречу."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "move",
+      "translation": "переезжать",
+      "category": "Глаголы",
+      "verbForms": "moved, moved",
+      "example": "We moved last month.",
+      "exampleTranslation": "Мы переехали в прошлом месяце."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "umziehen",
+      "translation": "переезжать",
+      "category": "Глаголы",
+      "verbForms": "zieht um, zog um, ist umgezogen",
+      "example": "Wir sind letzten Monat umgezogen.",
+      "exampleTranslation": "Мы переехали в прошлом месяце."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "order",
+      "translation": "заказывать",
+      "category": "Глаголы",
+      "verbForms": "ordered, ordered",
+      "example": "I ordered a pizza.",
+      "exampleTranslation": "Я заказал пиццу."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "bestellen",
+      "translation": "заказывать",
+      "category": "Глаголы",
+      "verbForms": "bestellt, bestellte, hat bestellt",
+      "example": "Ich habe eine Pizza bestellt.",
+      "exampleTranslation": "Я заказал пиццу."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "apply",
+      "translation": "подавать заявку",
+      "category": "Глаголы",
+      "verbForms": "applied, applied",
+      "example": "I applied for the job.",
+      "exampleTranslation": "Я подал заявку на вакансию."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "sich bewerben",
+      "translation": "подавать заявку",
+      "category": "Глаголы",
+      "verbForms": "bewirbt sich, bewarb sich, hat sich beworben",
+      "example": "Ich habe mich um die Stelle beworben.",
+      "exampleTranslation": "Я подал заявку на вакансию."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "recommend",
+      "translation": "рекомендовать",
+      "category": "Глаголы",
+      "verbForms": "recommended, recommended",
+      "example": "She recommended this course.",
+      "exampleTranslation": "Она порекомендовала этот курс."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "empfehlen",
+      "translation": "рекомендовать",
+      "category": "Глаголы",
+      "verbForms": "empfiehlt, empfahl, hat empfohlen",
+      "example": "Sie hat diesen Kurs empfohlen.",
+      "exampleTranslation": "Она порекомендовала этот курс."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "offer",
+      "translation": "предлагать",
+      "category": "Глаголы",
+      "verbForms": "offered, offered",
+      "example": "They offer technical support.",
+      "exampleTranslation": "Они предлагают техническую поддержку."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "anbieten",
+      "translation": "предлагать",
+      "category": "Глаголы",
+      "verbForms": "bietet an, bot an, hat angeboten",
+      "example": "Sie bieten technischen Support an.",
+      "exampleTranslation": "Они предлагают техническую поддержку."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "accept",
+      "translation": "принимать",
+      "category": "Глаголы",
+      "verbForms": "accepted, accepted",
+      "example": "He accepted the offer.",
+      "exampleTranslation": "Он принял предложение."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "annehmen",
+      "translation": "принимать",
+      "category": "Глаголы",
+      "verbForms": "nimmt an, nahm an, hat angenommen",
+      "example": "Er hat das Angebot angenommen.",
+      "exampleTranslation": "Он принял предложение."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "reject",
+      "translation": "отклонять",
+      "category": "Глаголы",
+      "verbForms": "rejected, rejected",
+      "example": "They rejected the request.",
+      "exampleTranslation": "Они отклонили запрос."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "ablehnen",
+      "translation": "отклонять",
+      "category": "Глаголы",
+      "verbForms": "lehnt ab, lehnte ab, hat abgelehnt",
+      "example": "Sie haben die Anfrage abgelehnt.",
+      "exampleTranslation": "Они отклонили запрос."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "avoid",
+      "translation": "избегать",
+      "category": "Глаголы",
+      "verbForms": "avoided, avoided",
+      "example": "We should avoid mistakes.",
+      "exampleTranslation": "Нам следует избегать ошибок."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "vermeiden",
+      "translation": "избегать",
+      "category": "Глаголы",
+      "verbForms": "vermeidet, vermied, hat vermieden",
+      "example": "Wir sollten Fehler vermeiden.",
+      "exampleTranslation": "Нам следует избегать ошибок."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "solve",
+      "translation": "решать",
+      "category": "Глаголы",
+      "verbForms": "solved, solved",
+      "example": "I solved the problem.",
+      "exampleTranslation": "Я решил проблему."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "lösen",
+      "translation": "решать",
+      "category": "Глаголы",
+      "verbForms": "löst, löste, hat gelöst",
+      "example": "Ich habe das Problem gelöst.",
+      "exampleTranslation": "Я решил проблему."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "replace",
+      "translation": "заменять",
+      "category": "Глаголы",
+      "verbForms": "replaced, replaced",
+      "example": "Replace the damaged part.",
+      "exampleTranslation": "Замени повреждённую деталь."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "ersetzen",
+      "translation": "заменять",
+      "category": "Глаголы",
+      "verbForms": "ersetzt, ersetzte, hat ersetzt",
+      "example": "Ersetze das beschädigte Teil.",
+      "exampleTranslation": "Замени повреждённую деталь."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "compare",
+      "translation": "сравнивать",
+      "category": "Глаголы",
+      "verbForms": "compared, compared",
+      "example": "Compare the prices first.",
+      "exampleTranslation": "Сначала сравни цены."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "vergleichen",
+      "translation": "сравнивать",
+      "category": "Глаголы",
+      "verbForms": "vergleicht, verglich, hat verglichen",
+      "example": "Vergleiche zuerst die Preise.",
+      "exampleTranslation": "Сначала сравни цены."
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "agree",
+      "translation": "соглашаться",
+      "category": "Глаголы",
+      "verbForms": "agreed, agreed",
+      "example": "I agree with your suggestion.",
+      "exampleTranslation": "Я согласен с твоим предложением."
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "zustimmen",
+      "translation": "соглашаться",
+      "category": "Глаголы",
+      "verbForms": "stimmt zu, stimmte zu, hat zugestimmt",
+      "example": "Ich stimme deinem Vorschlag zu.",
+      "exampleTranslation": "Я согласен с твоим предложением."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "assess",
+      "translation": "оценивать",
+      "category": "Глаголы",
+      "verbForms": "assessed, assessed",
+      "example": "We assessed the situation.",
+      "exampleTranslation": "Мы оценили ситуацию."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "beurteilen",
+      "translation": "оценивать",
+      "category": "Глаголы",
+      "verbForms": "beurteilt, beurteilte, hat beurteilt",
+      "example": "Wir haben die Situation beurteilt.",
+      "exampleTranslation": "Мы оценили ситуацию."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "justify",
+      "translation": "обосновывать",
+      "category": "Глаголы",
+      "verbForms": "justified, justified",
+      "example": "Can you justify the expense?",
+      "exampleTranslation": "Можешь обосновать расход?"
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "rechtfertigen",
+      "translation": "обосновывать",
+      "category": "Глаголы",
+      "verbForms": "rechtfertigt, rechtfertigte, hat gerechtfertigt",
+      "example": "Kannst du die Ausgabe rechtfertigen?",
+      "exampleTranslation": "Можешь обосновать расход?"
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "negotiate",
+      "translation": "вести переговоры",
+      "category": "Глаголы",
+      "verbForms": "negotiated, negotiated",
+      "example": "They negotiated the terms of the contract.",
+      "exampleTranslation": "Они вели переговоры об условиях договора."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "verhandeln",
+      "translation": "вести переговоры",
+      "category": "Глаголы",
+      "verbForms": "verhandelt, verhandelte, hat verhandelt",
+      "example": "Sie verhandelten über die Vertragsbedingungen.",
+      "exampleTranslation": "Они вели переговоры об условиях договора."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "maintain",
+      "translation": "поддерживать",
+      "category": "Глаголы",
+      "verbForms": "maintained, maintained",
+      "example": "We must maintain quality.",
+      "exampleTranslation": "Мы должны поддерживать качество."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "aufrechterhalten",
+      "translation": "поддерживать",
+      "category": "Глаголы",
+      "verbForms": "hält aufrecht, hielt aufrecht, hat aufrechterhalten",
+      "example": "Wir müssen die Qualität aufrechterhalten.",
+      "exampleTranslation": "Мы должны поддерживать качество."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "contribute",
+      "translation": "вносить вклад",
+      "category": "Глаголы",
+      "verbForms": "contributed, contributed",
+      "example": "Everyone contributed to the project.",
+      "exampleTranslation": "Все внесли вклад в проект."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "beitragen",
+      "translation": "вносить вклад",
+      "category": "Глаголы",
+      "verbForms": "trägt bei, trug bei, hat beigetragen",
+      "example": "Alle haben zum Projekt beigetragen.",
+      "exampleTranslation": "Все внесли вклад в проект."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "overcome",
+      "translation": "преодолевать",
+      "category": "Глаголы",
+      "verbForms": "overcame, overcome",
+      "example": "She overcame her fear.",
+      "exampleTranslation": "Она преодолела свой страх."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "überwinden",
+      "translation": "преодолевать",
+      "category": "Глаголы",
+      "verbForms": "überwindet, überwand, hat überwunden",
+      "example": "Sie hat ihre Angst überwunden.",
+      "exampleTranslation": "Она преодолела свой страх."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "enforce",
+      "translation": "добиваться соблюдения",
+      "category": "Глаголы",
+      "verbForms": "enforced, enforced",
+      "example": "The authority enforces the rules.",
+      "exampleTranslation": "Орган власти обеспечивает соблюдение правил."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "durchsetzen",
+      "translation": "добиваться соблюдения",
+      "category": "Глаголы",
+      "verbForms": "setzt durch, setzte durch, hat durchgesetzt",
+      "example": "Die Behörde setzt die Regeln durch.",
+      "exampleTranslation": "Орган власти обеспечивает соблюдение правил."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "adapt",
+      "translation": "адаптироваться",
+      "category": "Глаголы",
+      "verbForms": "adapted, adapted",
+      "example": "We adapted to the new situation.",
+      "exampleTranslation": "Мы адаптировались к новой ситуации."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "sich anpassen",
+      "translation": "адаптироваться",
+      "category": "Глаголы",
+      "verbForms": "passt sich an, passte sich an, hat sich angepasst",
+      "example": "Wir haben uns an die neue Situation angepasst.",
+      "exampleTranslation": "Мы адаптировались к новой ситуации."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "withdraw",
+      "translation": "отзывать",
+      "category": "Глаголы",
+      "verbForms": "withdrew, withdrawn",
+      "example": "He withdrew his application.",
+      "exampleTranslation": "Он отозвал заявление."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "zurückziehen",
+      "translation": "отзывать",
+      "category": "Глаголы",
+      "verbForms": "zieht zurück, zog zurück, hat zurückgezogen",
+      "example": "Er hat seine Bewerbung zurückgezogen.",
+      "exampleTranslation": "Он отозвал заявление."
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "allocate",
+      "translation": "выделять",
+      "category": "Глаголы",
+      "verbForms": "allocated, allocated",
+      "example": "We allocated more resources.",
+      "exampleTranslation": "Мы выделили больше ресурсов."
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "zuweisen",
+      "translation": "выделять",
+      "category": "Глаголы",
+      "verbForms": "weist zu, wies zu, hat zugewiesen",
+      "example": "Wir haben mehr Ressourcen zugewiesen.",
+      "exampleTranslation": "Мы выделили больше ресурсов."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "substantiate",
+      "translation": "подкреплять доказательствами",
+      "category": "Глаголы",
+      "verbForms": "substantiated, substantiated",
+      "example": "The evidence substantiates the claim.",
+      "exampleTranslation": "Доказательства подкрепляют утверждение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "untermauern",
+      "translation": "подкреплять доказательствами",
+      "category": "Глаголы",
+      "verbForms": "untermauert, untermauerte, hat untermauert",
+      "example": "Die Belege untermauern die Behauptung.",
+      "exampleTranslation": "Доказательства подкрепляют утверждение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "mitigate",
+      "translation": "смягчать",
+      "category": "Глаголы",
+      "verbForms": "mitigated, mitigated",
+      "example": "The measure mitigates the risk.",
+      "exampleTranslation": "Мера снижает риск."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "abmildern",
+      "translation": "смягчать",
+      "category": "Глаголы",
+      "verbForms": "mildert ab, milderte ab, hat abgemildert",
+      "example": "Die Massnahme mildert das Risiko ab.",
+      "exampleTranslation": "Мера снижает риск."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "reconcile",
+      "translation": "согласовывать",
+      "category": "Глаголы",
+      "verbForms": "reconciled, reconciled",
+      "example": "We must reconcile competing interests.",
+      "exampleTranslation": "Мы должны согласовать противоречивые интересы."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "vereinbaren",
+      "translation": "согласовывать",
+      "category": "Глаголы",
+      "verbForms": "vereinbart, vereinbarte, hat vereinbart",
+      "example": "Wir müssen widerstreitende Interessen vereinbaren.",
+      "exampleTranslation": "Мы должны согласовать противоречивые интересы."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "scrutinize",
+      "translation": "тщательно проверять",
+      "category": "Глаголы",
+      "verbForms": "scrutinized, scrutinized",
+      "example": "They scrutinized the proposal.",
+      "exampleTranslation": "Они тщательно проверили предложение."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "eingehend prüfen",
+      "translation": "тщательно проверять",
+      "category": "Глаголы",
+      "verbForms": "prüft, prüfte, hat geprüft",
+      "example": "Sie haben den Vorschlag eingehend geprüft.",
+      "exampleTranslation": "Они тщательно проверили предложение."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "undermine",
+      "translation": "подрывать",
+      "category": "Глаголы",
+      "verbForms": "undermined, undermined",
+      "example": "This undermines public trust.",
+      "exampleTranslation": "Это подрывает общественное доверие."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "untergraben",
+      "translation": "подрывать",
+      "category": "Глаголы",
+      "verbForms": "untergräbt, untergrub, hat untergraben",
+      "example": "Das untergräbt das öffentliche Vertrauen.",
+      "exampleTranslation": "Это подрывает общественное доверие."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "infer",
+      "translation": "делать вывод",
+      "category": "Глаголы",
+      "verbForms": "inferred, inferred",
+      "example": "What can we infer from this?",
+      "exampleTranslation": "Какой вывод мы можем сделать?"
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "schlussfolgern",
+      "translation": "делать вывод",
+      "category": "Глаголы",
+      "verbForms": "schlussfolgert, schlussfolgerte, hat geschlussfolgert",
+      "example": "Was können wir daraus schlussfolgern?",
+      "exampleTranslation": "Какой вывод мы можем сделать?"
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "preclude",
+      "translation": "исключать возможность",
+      "category": "Глаголы",
+      "verbForms": "precluded, precluded",
+      "example": "The evidence does not preclude other explanations.",
+      "exampleTranslation": "Доказательства не исключают другие объяснения."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "ausschliessen",
+      "translation": "исключать возможность",
+      "category": "Глаголы",
+      "verbForms": "schliesst aus, schloss aus, hat ausgeschlossen",
+      "example": "Die Belege schliessen andere Erklärungen nicht aus.",
+      "exampleTranslation": "Доказательства не исключают другие объяснения."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "elicit",
+      "translation": "вызывать реакцию",
+      "category": "Глаголы",
+      "verbForms": "elicited, elicited",
+      "example": "The question elicited a strong reaction.",
+      "exampleTranslation": "Вопрос вызвал сильную реакцию."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "hervorrufen",
+      "translation": "вызывать реакцию",
+      "category": "Глаголы",
+      "verbForms": "ruft hervor, rief hervor, hat hervorgerufen",
+      "example": "Die Frage rief eine starke Reaktion hervor.",
+      "exampleTranslation": "Вопрос вызвал сильную реакцию."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "consolidate",
+      "translation": "укреплять",
+      "category": "Глаголы",
+      "verbForms": "consolidated, consolidated",
+      "example": "The company consolidated its position.",
+      "exampleTranslation": "Компания укрепила свою позицию."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "konsolidieren",
+      "translation": "укреплять",
+      "category": "Глаголы",
+      "verbForms": "konsolidiert, konsolidierte, hat konsolidiert",
+      "example": "Das Unternehmen hat seine Position konsolidiert.",
+      "exampleTranslation": "Компания укрепила свою позицию."
+    },
+    {
+      "language": "en",
+      "level": "C1",
+      "term": "exacerbate",
+      "translation": "усугублять",
+      "category": "Глаголы",
+      "verbForms": "exacerbated, exacerbated",
+      "example": "The delay exacerbated the problem.",
+      "exampleTranslation": "Задержка усугубила проблему."
+    },
+    {
+      "language": "de",
+      "level": "C1",
+      "term": "verschärfen",
+      "translation": "усугублять",
+      "category": "Глаголы",
+      "verbForms": "verschärft, verschärfte, hat verschärft",
+      "example": "Die Verzögerung hat das Problem verschärft.",
+      "exampleTranslation": "Задержка усугубила проблему."
     }
   ]
 }
