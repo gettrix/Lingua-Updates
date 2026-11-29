@@ -1,5 +1,5 @@
 {
-  "revision": 6,
+  "revision": 7,
   "words": [
     {
       "language": "en",
@@ -6533,6 +6533,986 @@
       "category": "Базовая лексика",
       "example": "Wir brauchen drei Stühle.",
       "exampleTranslation": "Нам нужны три стула."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "not",
+      "translation": "не",
+      "example": "I am not ready yet.",
+      "exampleTranslation": "Я ещё не готов.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "just",
+      "translation": "только; просто",
+      "example": "I just need a minute.",
+      "exampleTranslation": "Мне нужна всего минута.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "like",
+      "translation": "нравиться",
+      "example": "I like this book.",
+      "exampleTranslation": "Мне нравится эта книга.",
+      "category": "Глаголы",
+      "verbForms": "liked, liked"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "out",
+      "translation": "наружу; вне",
+      "example": "Let's go out.",
+      "exampleTranslation": "Давай выйдем на улицу.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "time",
+      "translation": "время",
+      "example": "Do you have time today?",
+      "exampleTranslation": "У тебя есть время сегодня?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "people",
+      "translation": "люди",
+      "example": "Many people use this train.",
+      "exampleTranslation": "Многие люди ездят на этом поезде.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "also",
+      "translation": "также; тоже",
+      "example": "I also speak German.",
+      "exampleTranslation": "Я также говорю по-немецки.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "first",
+      "translation": "первый; сначала",
+      "example": "Read the first sentence.",
+      "exampleTranslation": "Прочитай первое предложение.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "then",
+      "translation": "затем; тогда",
+      "example": "Finish your work, then call me.",
+      "exampleTranslation": "Закончи работу, а затем позвони мне.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "back",
+      "translation": "назад; обратно",
+      "example": "Come back tomorrow.",
+      "exampleTranslation": "Возвращайся завтра.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "way",
+      "translation": "путь; способ",
+      "example": "There is another way to do it.",
+      "exampleTranslation": "Есть другой способ это сделать.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "much",
+      "translation": "много; намного",
+      "example": "How much water do you need?",
+      "exampleTranslation": "Сколько воды тебе нужно?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "really",
+      "translation": "действительно; очень",
+      "example": "I really like this place.",
+      "exampleTranslation": "Мне очень нравится это место.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "right",
+      "translation": "правильный; правый",
+      "example": "You are right.",
+      "exampleTranslation": "Ты прав.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "year",
+      "translation": "год",
+      "example": "I moved here last year.",
+      "exampleTranslation": "Я переехал сюда в прошлом году.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "day",
+      "translation": "день",
+      "example": "Have a nice day!",
+      "exampleTranslation": "Хорошего дня!",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "too",
+      "translation": "тоже; слишком",
+      "example": "This bag is too heavy.",
+      "exampleTranslation": "Эта сумка слишком тяжёлая.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "off",
+      "translation": "выключенный; прочь",
+      "example": "Turn off the light.",
+      "exampleTranslation": "Выключи свет.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "life",
+      "translation": "жизнь",
+      "example": "Life is not always easy.",
+      "exampleTranslation": "Жизнь не всегда лёгкая.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "world",
+      "translation": "мир",
+      "example": "People around the world learn languages.",
+      "exampleTranslation": "Люди во всём мире изучают языки.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "down",
+      "translation": "вниз; внизу",
+      "example": "Sit down, please.",
+      "exampleTranslation": "Садись, пожалуйста.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "great",
+      "translation": "отличный; большой",
+      "example": "That's a great idea.",
+      "exampleTranslation": "Это отличная идея.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "best",
+      "translation": "лучший",
+      "example": "This is the best option.",
+      "exampleTranslation": "Это лучший вариант.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "love",
+      "translation": "любовь; любить",
+      "example": "I love my family.",
+      "exampleTranslation": "Я люблю свою семью.",
+      "category": "Глаголы",
+      "verbForms": "loved, loved"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "man",
+      "translation": "мужчина",
+      "example": "The man is waiting outside.",
+      "exampleTranslation": "Мужчина ждёт на улице.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "home",
+      "translation": "дом; домой",
+      "example": "I am going home.",
+      "exampleTranslation": "Я иду домой.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "long",
+      "translation": "длинный; долгий",
+      "example": "It was a long journey.",
+      "exampleTranslation": "Это было долгое путешествие.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "look",
+      "translation": "смотреть; выглядеть",
+      "example": "Look at this picture.",
+      "exampleTranslation": "Посмотри на эту картинку.",
+      "category": "Глаголы",
+      "verbForms": "looked, looked"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "use",
+      "translation": "использовать",
+      "example": "Can I use your phone?",
+      "exampleTranslation": "Могу я воспользоваться твоим телефоном?",
+      "category": "Глаголы",
+      "verbForms": "used, used"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "same",
+      "translation": "тот же; одинаковый",
+      "example": "We have the same problem.",
+      "exampleTranslation": "У нас одинаковая проблема.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "better",
+      "translation": "лучше; лучший",
+      "example": "I feel better today.",
+      "exampleTranslation": "Сегодня я чувствую себя лучше.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "high",
+      "translation": "высокий",
+      "example": "The price is too high.",
+      "exampleTranslation": "Цена слишком высокая.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "little",
+      "translation": "маленький; мало",
+      "example": "I have very little time.",
+      "exampleTranslation": "У меня очень мало времени.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "own",
+      "translation": "свой; собственный",
+      "example": "I have my own room.",
+      "exampleTranslation": "У меня есть своя комната.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "game",
+      "translation": "игра",
+      "example": "Let's play a game.",
+      "exampleTranslation": "Давай сыграем в игру.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "thing",
+      "translation": "вещь; предмет",
+      "example": "Put your things here.",
+      "exampleTranslation": "Положи свои вещи сюда.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "place",
+      "translation": "место",
+      "example": "This is a quiet place.",
+      "exampleTranslation": "Это тихое место.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "again",
+      "translation": "снова; ещё раз",
+      "example": "Please say that again.",
+      "exampleTranslation": "Пожалуйста, скажи это ещё раз.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "end",
+      "translation": "конец",
+      "example": "We will meet at the end of the week.",
+      "exampleTranslation": "Мы встретимся в конце недели.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "show",
+      "translation": "показывать",
+      "example": "Show me your ticket.",
+      "exampleTranslation": "Покажи мне свой билет.",
+      "category": "Глаголы",
+      "verbForms": "showed, shown"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "feel",
+      "translation": "чувствовать",
+      "example": "I feel tired.",
+      "exampleTranslation": "Я чувствую усталость.",
+      "category": "Глаголы",
+      "verbForms": "felt, felt"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sure",
+      "translation": "уверенный",
+      "example": "Are you sure?",
+      "exampleTranslation": "Ты уверен?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "team",
+      "translation": "команда",
+      "example": "We work in a small team.",
+      "exampleTranslation": "Мы работаем в небольшой команде.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "keep",
+      "translation": "держать; сохранять",
+      "example": "Keep the door closed.",
+      "exampleTranslation": "Держи дверь закрытой.",
+      "category": "Глаголы",
+      "verbForms": "kept, kept"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "put",
+      "translation": "класть; ставить",
+      "example": "Put the cup on the table.",
+      "exampleTranslation": "Поставь чашку на стол.",
+      "category": "Глаголы",
+      "verbForms": "put, put"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "free",
+      "translation": "свободный; бесплатный",
+      "example": "Are you free tomorrow?",
+      "exampleTranslation": "Ты свободен завтра?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "second",
+      "translation": "второй; секунда",
+      "example": "Take the second street on the left.",
+      "exampleTranslation": "Поверни на вторую улицу налево.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "away",
+      "translation": "прочь; вдали",
+      "example": "The station is two kilometres away.",
+      "exampleTranslation": "Вокзал в двух километрах отсюда.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "left",
+      "translation": "левый; налево",
+      "example": "Turn left at the corner.",
+      "exampleTranslation": "Поверни налево на углу.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "number",
+      "translation": "число; номер",
+      "example": "What is your phone number?",
+      "exampleTranslation": "Какой у тебя номер телефона?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "name",
+      "translation": "имя; название",
+      "example": "My name is Anna.",
+      "exampleTranslation": "Меня зовут Анна.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "night",
+      "translation": "ночь",
+      "example": "I slept well last night.",
+      "exampleTranslation": "Я хорошо спал прошлой ночью.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "play",
+      "translation": "играть",
+      "example": "The children play in the garden.",
+      "exampleTranslation": "Дети играют в саду.",
+      "category": "Глаголы",
+      "verbForms": "played, played"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "let",
+      "translation": "позволять",
+      "example": "Let me help you.",
+      "exampleTranslation": "Позволь мне помочь тебе.",
+      "category": "Глаголы",
+      "verbForms": "let, let"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "real",
+      "translation": "настоящий",
+      "example": "Is this real gold?",
+      "exampleTranslation": "Это настоящее золото?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "da",
+      "translation": "там; здесь; тут",
+      "example": "Ich bin gleich da.",
+      "exampleTranslation": "Я скоро буду на месте.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "dann",
+      "translation": "затем; тогда",
+      "example": "Wir essen und gehen dann spazieren.",
+      "exampleTranslation": "Мы поедим, а затем пойдём гулять.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "mehr",
+      "translation": "больше",
+      "example": "Ich brauche mehr Zeit.",
+      "exampleTranslation": "Мне нужно больше времени.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Mal",
+      "translation": "раз",
+      "example": "Dieses Mal komme ich früher.",
+      "exampleTranslation": "В этот раз я приду раньше.",
+      "category": "Существительные",
+      "plural": "die Male"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "wieder",
+      "translation": "снова; опять",
+      "example": "Wir sehen uns morgen wieder.",
+      "exampleTranslation": "Мы снова увидимся завтра.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "also",
+      "translation": "итак; значит",
+      "example": "Also, was machen wir jetzt?",
+      "exampleTranslation": "Итак, что мы теперь делаем?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Zeit",
+      "translation": "время",
+      "example": "Hast du heute Zeit?",
+      "exampleTranslation": "У тебя есть время сегодня?",
+      "category": "Существительные",
+      "plural": "die Zeiten"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "ganz",
+      "translation": "целый; совсем; полностью",
+      "example": "Ich bin den ganzen Tag zu Hause.",
+      "exampleTranslation": "Я дома весь день.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "selbst",
+      "translation": "сам; даже",
+      "example": "Das kann ich selbst machen.",
+      "exampleTranslation": "Я могу сделать это сам.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "nichts",
+      "translation": "ничего",
+      "example": "Ich sehe nichts.",
+      "exampleTranslation": "Я ничего не вижу.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "nun",
+      "translation": "теперь; сейчас",
+      "example": "Was machen wir nun?",
+      "exampleTranslation": "Что мы теперь делаем?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Leben",
+      "translation": "жизнь",
+      "example": "Das Leben ist schön.",
+      "exampleTranslation": "Жизнь прекрасна.",
+      "category": "Существительные",
+      "plural": "die Leben"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "die Macht",
+      "translation": "власть; сила",
+      "example": "Er hat viel Macht.",
+      "exampleTranslation": "У него большая власть.",
+      "category": "Существительные",
+      "plural": "die Mächte"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Jahr",
+      "translation": "год",
+      "example": "Wir fahren jedes Jahr in die Berge.",
+      "exampleTranslation": "Мы каждый год ездим в горы.",
+      "category": "Существительные",
+      "plural": "die Jahre"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "ob",
+      "translation": "ли (в косвенном вопросе)",
+      "example": "Ich weiss nicht, ob er kommt.",
+      "exampleTranslation": "Я не знаю, придёт ли он.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "gerade",
+      "translation": "прямо; как раз; сейчас",
+      "example": "Ich bin gerade beschäftigt.",
+      "exampleTranslation": "Я сейчас занят.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "lassen",
+      "translation": "позволять; оставлять",
+      "example": "Lass die Tür offen.",
+      "exampleTranslation": "Оставь дверь открытой.",
+      "category": "Глаголы",
+      "verbForms": "lässt, liess, hat gelassen"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "weiss",
+      "translation": "белый",
+      "example": "Die Wand ist weiss.",
+      "exampleTranslation": "Стена белая.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "weiter",
+      "translation": "дальше",
+      "example": "Gehen Sie bitte weiter.",
+      "exampleTranslation": "Проходите дальше, пожалуйста.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "wirklich",
+      "translation": "действительно",
+      "example": "Ist das wirklich wahr?",
+      "exampleTranslation": "Это действительно правда?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Mann",
+      "translation": "мужчина; муж",
+      "example": "Der Mann wartet auf den Bus.",
+      "exampleTranslation": "Мужчина ждёт автобус.",
+      "category": "Существительные",
+      "plural": "die Männer"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "wohl",
+      "translation": "вероятно; хорошо (в выражениях)",
+      "example": "Er kommt wohl später.",
+      "exampleTranslation": "Он, вероятно, придёт позже.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "vielleicht",
+      "translation": "может быть; возможно",
+      "example": "Vielleicht komme ich morgen.",
+      "exampleTranslation": "Может быть, я приду завтра.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Tag",
+      "translation": "день",
+      "example": "Ich lerne jeden Tag Deutsch.",
+      "exampleTranslation": "Я каждый день учу немецкий.",
+      "category": "Существительные",
+      "plural": "die Tage"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "bereits",
+      "translation": "уже",
+      "example": "Der Zug ist bereits abgefahren.",
+      "exampleTranslation": "Поезд уже отправился.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Ende",
+      "translation": "конец",
+      "example": "Das ist das Ende der Geschichte.",
+      "exampleTranslation": "Это конец истории.",
+      "category": "Существительные",
+      "plural": "die Enden"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Weg",
+      "translation": "путь; дорога",
+      "example": "Kennst du den Weg zum Bahnhof?",
+      "exampleTranslation": "Ты знаешь дорогу к вокзалу?",
+      "category": "Существительные",
+      "plural": "die Wege"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Uhr",
+      "translation": "часы",
+      "example": "Die Uhr ist kaputt.",
+      "exampleTranslation": "Часы сломаны.",
+      "category": "Существительные",
+      "plural": "die Uhren"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "besser",
+      "translation": "лучше",
+      "example": "Heute geht es mir besser.",
+      "exampleTranslation": "Сегодня я чувствую себя лучше.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Frau",
+      "translation": "женщина; жена",
+      "example": "Die Frau liest ein Buch.",
+      "exampleTranslation": "Женщина читает книгу.",
+      "category": "Существительные",
+      "plural": "die Frauen"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Welt",
+      "translation": "мир",
+      "example": "Ich möchte die Welt sehen.",
+      "exampleTranslation": "Я хочу увидеть мир.",
+      "category": "Существительные",
+      "plural": "die Welten"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "einmal",
+      "translation": "однажды; один раз",
+      "example": "Ich war einmal in Bern.",
+      "exampleTranslation": "Я однажды был в Берне.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "genau",
+      "translation": "точно; именно",
+      "example": "Das ist genau richtig.",
+      "exampleTranslation": "Это совершенно правильно.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "gar",
+      "translation": "совсем; вовсе",
+      "example": "Ich habe gar keine Zeit.",
+      "exampleTranslation": "У меня совсем нет времени.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Leute",
+      "translation": "люди",
+      "example": "Hier sind viele Leute.",
+      "exampleTranslation": "Здесь много людей.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "etwa",
+      "translation": "примерно; около",
+      "example": "Es dauert etwa zehn Minuten.",
+      "exampleTranslation": "Это занимает примерно десять минут.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "natürlich",
+      "translation": "конечно; естественно",
+      "example": "Natürlich helfe ich dir.",
+      "exampleTranslation": "Конечно, я тебе помогу.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "das Recht",
+      "translation": "право",
+      "example": "Du hast das Recht, Nein zu sagen.",
+      "exampleTranslation": "Ты имеешь право сказать «нет».",
+      "category": "Существительные",
+      "plural": "die Rechte"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Teil",
+      "translation": "часть",
+      "example": "Das ist der erste Teil.",
+      "exampleTranslation": "Это первая часть.",
+      "category": "Существительные",
+      "plural": "die Teile"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "gleich",
+      "translation": "одинаковый; скоро",
+      "example": "Ich komme gleich.",
+      "exampleTranslation": "Я сейчас приду.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "lange",
+      "translation": "долго",
+      "example": "Wie lange dauert der Kurs?",
+      "exampleTranslation": "Сколько длится курс?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "eigentlich",
+      "translation": "вообще-то; собственно",
+      "example": "Was möchtest du eigentlich?",
+      "exampleTranslation": "Чего ты, собственно, хочешь?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "fast",
+      "translation": "почти",
+      "example": "Ich bin fast fertig.",
+      "exampleTranslation": "Я почти закончил.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "erste",
+      "translation": "первый (форма прилагательного)",
+      "example": "Das ist meine erste Reise.",
+      "exampleTranslation": "Это моя первая поездка.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "zurück",
+      "translation": "назад; обратно",
+      "example": "Wann kommst du zurück?",
+      "exampleTranslation": "Когда ты вернёшься?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Paar",
+      "translation": "пара",
+      "example": "Ich brauche ein Paar Schuhe.",
+      "exampleTranslation": "Мне нужна пара ботинок.",
+      "category": "Существительные",
+      "plural": "die Paare"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "klar",
+      "translation": "ясный; понятный",
+      "example": "Ist alles klar?",
+      "exampleTranslation": "Всё понятно?",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "zusammen",
+      "translation": "вместе",
+      "example": "Wir lernen zusammen.",
+      "exampleTranslation": "Мы учимся вместе.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Würde",
+      "translation": "достоинство",
+      "example": "Jeder Mensch hat Würde.",
+      "exampleTranslation": "У каждого человека есть достоинство.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "die Hast",
+      "translation": "спешка",
+      "example": "In der Hast habe ich den Schlüssel vergessen.",
+      "exampleTranslation": "В спешке я забыл ключ.",
+      "category": "Базовая лексика"
+    },
+    {
+      "language": "de",
+      "level": "B2",
+      "term": "das Soll",
+      "translation": "плановый показатель; дебет",
+      "example": "Das Soll wurde nicht erreicht.",
+      "exampleTranslation": "Плановый показатель не был достигнут.",
+      "category": "Базовая лексика"
     }
   ]
 }
