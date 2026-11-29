@@ -1,5 +1,5 @@
 {
-  "revision": 8,
+  "revision": 9,
   "words": [
     {
       "language": "en",
@@ -8701,6 +8701,1431 @@
       "example": "Endlich ist der Zug da.",
       "exampleTranslation": "Наконец поезд приехал.",
       "category": "Базовая лексика"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "future",
+      "translation": "будущее",
+      "category": "Существительные",
+      "example": "I am thinking about the future.",
+      "exampleTranslation": "Я думаю о будущем."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Zukunft",
+      "translation": "будущее",
+      "category": "Существительные",
+      "example": "Ich denke an die Zukunft.",
+      "exampleTranslation": "Я думаю о будущем."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "light",
+      "translation": "свет",
+      "category": "Существительные",
+      "example": "Turn on the light, please.",
+      "exampleTranslation": "Включи свет, пожалуйста."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Licht",
+      "translation": "свет",
+      "category": "Существительные",
+      "example": "Mach bitte das Licht an.",
+      "exampleTranslation": "Включи свет, пожалуйста.",
+      "plural": "die Lichter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "morning",
+      "translation": "утро",
+      "category": "Существительные",
+      "example": "I drink tea in the morning.",
+      "exampleTranslation": "Я пью чай утром."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Morgen",
+      "translation": "утро",
+      "category": "Существительные",
+      "example": "Ich trinke am Morgen Tee.",
+      "exampleTranslation": "Я пью чай утром.",
+      "plural": "die Morgen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "age",
+      "translation": "возраст",
+      "category": "Существительные",
+      "example": "Age is not important.",
+      "exampleTranslation": "Возраст не важен."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Alter",
+      "translation": "возраст",
+      "category": "Существительные",
+      "example": "Das Alter ist nicht wichtig.",
+      "exampleTranslation": "Возраст не важен."
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "form",
+      "translation": "бланк",
+      "category": "Существительные",
+      "example": "Please fill in the form.",
+      "exampleTranslation": "Пожалуйста, заполни бланк."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Formular",
+      "translation": "бланк",
+      "category": "Существительные",
+      "example": "Bitte füll das Formular aus.",
+      "exampleTranslation": "Пожалуйста, заполни бланк.",
+      "plural": "die Formulare"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "fire",
+      "translation": "огонь",
+      "category": "Существительные",
+      "example": "The fire is warm.",
+      "exampleTranslation": "От огня тепло."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Feuer",
+      "translation": "огонь",
+      "category": "Существительные",
+      "example": "Das Feuer ist warm.",
+      "exampleTranslation": "От огня тепло.",
+      "plural": "die Feuer"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "fun",
+      "translation": "веселье; удовольствие",
+      "category": "Существительные",
+      "example": "The game is fun.",
+      "exampleTranslation": "Игра приносит удовольствие."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Spass",
+      "translation": "веселье; удовольствие",
+      "category": "Существительные",
+      "example": "Das Spiel macht Spass.",
+      "exampleTranslation": "Игра приносит удовольствие."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "phone",
+      "translation": "телефон",
+      "category": "Существительные",
+      "example": "The phone is ringing.",
+      "exampleTranslation": "Телефон звонит."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Telefon",
+      "translation": "телефон",
+      "category": "Существительные",
+      "example": "Das Telefon klingelt.",
+      "exampleTranslation": "Телефон звонит.",
+      "plural": "die Telefone"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "art",
+      "translation": "искусство",
+      "category": "Существительные",
+      "example": "I like modern art.",
+      "exampleTranslation": "Мне нравится современное искусство."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Kunst",
+      "translation": "искусство",
+      "category": "Существительные",
+      "example": "Ich mag moderne Kunst.",
+      "exampleTranslation": "Мне нравится современное искусство.",
+      "plural": "die Künste"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "building",
+      "translation": "здание",
+      "category": "Существительные",
+      "example": "The building has four floors.",
+      "exampleTranslation": "В здании четыре этажа."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Gebäude",
+      "translation": "здание",
+      "category": "Существительные",
+      "example": "Das Gebäude hat vier Stockwerke.",
+      "exampleTranslation": "В здании четыре этажа.",
+      "plural": "die Gebäude"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "plan",
+      "translation": "план",
+      "category": "Существительные",
+      "example": "We need a plan.",
+      "exampleTranslation": "Нам нужен план."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Plan",
+      "translation": "план",
+      "category": "Существительные",
+      "example": "Wir brauchen einen Plan.",
+      "exampleTranslation": "Нам нужен план.",
+      "plural": "die Pläne"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "list",
+      "translation": "список",
+      "category": "Существительные",
+      "example": "Your name is on the list.",
+      "exampleTranslation": "Твоё имя в списке."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Liste",
+      "translation": "список",
+      "category": "Существительные",
+      "example": "Dein Name steht auf der Liste.",
+      "exampleTranslation": "Твоё имя в списке.",
+      "plural": "die Listen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "son",
+      "translation": "сын",
+      "category": "Существительные",
+      "example": "Her son goes to school.",
+      "exampleTranslation": "Её сын ходит в школу."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Sohn",
+      "translation": "сын",
+      "category": "Существительные",
+      "example": "Ihr Sohn geht zur Schule.",
+      "exampleTranslation": "Её сын ходит в школу.",
+      "plural": "die Söhne"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "college",
+      "translation": "высшее учебное заведение",
+      "category": "Существительные",
+      "example": "She studies at a college.",
+      "exampleTranslation": "Она учится в высшем учебном заведении."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Hochschule",
+      "translation": "высшее учебное заведение",
+      "category": "Существительные",
+      "example": "Sie studiert an einer Hochschule.",
+      "exampleTranslation": "Она учится в высшем учебном заведении.",
+      "plural": "die Hochschulen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "example",
+      "translation": "пример",
+      "category": "Существительные",
+      "example": "Can you give me an example?",
+      "exampleTranslation": "Можешь привести мне пример?"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "program",
+      "translation": "программа",
+      "category": "Существительные",
+      "example": "Start the program.",
+      "exampleTranslation": "Запусти программу."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Programm",
+      "translation": "программа",
+      "category": "Существительные",
+      "example": "Starte das Programm.",
+      "exampleTranslation": "Запусти программу.",
+      "plural": "die Programme"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "baby",
+      "translation": "младенец",
+      "category": "Существительные",
+      "example": "The baby is sleeping.",
+      "exampleTranslation": "Младенец спит."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Baby",
+      "translation": "младенец",
+      "category": "Существительные",
+      "example": "Das Baby schläft.",
+      "exampleTranslation": "Младенец спит.",
+      "plural": "die Babys"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "March",
+      "translation": "март",
+      "category": "Существительные",
+      "example": "My course starts in March.",
+      "exampleTranslation": "Мой курс начинается в марте."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der März",
+      "translation": "март",
+      "category": "Существительные",
+      "example": "Mein Kurs beginnt im März.",
+      "exampleTranslation": "Мой курс начинается в марте."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "song",
+      "translation": "песня",
+      "category": "Существительные",
+      "example": "This is my favourite song.",
+      "exampleTranslation": "Это моя любимая песня."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Lied",
+      "translation": "песня",
+      "category": "Существительные",
+      "example": "Das ist mein Lieblingslied.",
+      "exampleTranslation": "Это моя любимая песня.",
+      "plural": "die Lieder"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "action",
+      "translation": "действие",
+      "category": "Существительные",
+      "example": "Every action has consequences.",
+      "exampleTranslation": "У каждого действия есть последствия."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Handlung",
+      "translation": "действие",
+      "category": "Существительные",
+      "example": "Jede Handlung hat Folgen.",
+      "exampleTranslation": "У каждого действия есть последствия.",
+      "plural": "die Handlungen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "month",
+      "translation": "месяц",
+      "category": "Существительные",
+      "example": "We meet once a month.",
+      "exampleTranslation": "Мы встречаемся раз в месяц."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Monat",
+      "translation": "месяц",
+      "category": "Существительные",
+      "example": "Wir treffen uns einmal im Monat.",
+      "exampleTranslation": "Мы встречаемся раз в месяц.",
+      "plural": "die Monate"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "board",
+      "translation": "доска",
+      "category": "Существительные",
+      "example": "The board is made of wood.",
+      "exampleTranslation": "Доска сделана из дерева."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Brett",
+      "translation": "доска",
+      "category": "Существительные",
+      "example": "Das Brett ist aus Holz.",
+      "exampleTranslation": "Доска сделана из дерева.",
+      "plural": "die Bretter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "field",
+      "translation": "поле",
+      "category": "Существительные",
+      "example": "There are cows in the field.",
+      "exampleTranslation": "На поле стоят коровы."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Feld",
+      "translation": "поле",
+      "category": "Существительные",
+      "example": "Auf dem Feld stehen Kühe.",
+      "exampleTranslation": "На поле стоят коровы.",
+      "plural": "die Felder"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "moment",
+      "translation": "момент",
+      "category": "Существительные",
+      "example": "Wait a moment, please.",
+      "exampleTranslation": "Подожди минутку, пожалуйста."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Moment",
+      "translation": "момент",
+      "category": "Существительные",
+      "example": "Warte bitte einen Moment.",
+      "exampleTranslation": "Подожди минутку, пожалуйста.",
+      "plural": "die Momente"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "town",
+      "translation": "небольшой город",
+      "category": "Существительные",
+      "example": "They live in a small town.",
+      "exampleTranslation": "Они живут в небольшом городе."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Kleinstadt",
+      "translation": "небольшой город",
+      "category": "Существительные",
+      "example": "Sie leben in einer Kleinstadt.",
+      "exampleTranslation": "Они живут в небольшом городе.",
+      "plural": "die Kleinstädte"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "fight",
+      "translation": "борьба; бой",
+      "category": "Существительные",
+      "example": "The fight for justice continues.",
+      "exampleTranslation": "Борьба за справедливость продолжается."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Kampf",
+      "translation": "борьба; бой",
+      "category": "Существительные",
+      "example": "Der Kampf für Gerechtigkeit geht weiter.",
+      "exampleTranslation": "Борьба за справедливость продолжается.",
+      "plural": "die Kämpfe"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "summer",
+      "translation": "лето",
+      "category": "Существительные",
+      "example": "I like summer.",
+      "exampleTranslation": "Я люблю лето."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Sommer",
+      "translation": "лето",
+      "category": "Существительные",
+      "example": "Ich mag den Sommer.",
+      "exampleTranslation": "Я люблю лето.",
+      "plural": "die Sommer"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "wife",
+      "translation": "жена",
+      "category": "Существительные",
+      "example": "His wife works here.",
+      "exampleTranslation": "Его жена работает здесь."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Ehefrau",
+      "translation": "жена",
+      "category": "Существительные",
+      "example": "Seine Ehefrau arbeitet hier.",
+      "exampleTranslation": "Его жена работает здесь.",
+      "plural": "die Ehefrauen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "date",
+      "translation": "дата",
+      "category": "Существительные",
+      "example": "Write the date here.",
+      "exampleTranslation": "Напиши здесь дату."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Datum",
+      "translation": "дата",
+      "category": "Существительные",
+      "example": "Schreib das Datum hier hin.",
+      "exampleTranslation": "Напиши здесь дату.",
+      "plural": "die Daten"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "beginning",
+      "translation": "начало",
+      "category": "Существительные",
+      "example": "Read the beginning of the story.",
+      "exampleTranslation": "Прочитай начало истории."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Anfang",
+      "translation": "начало",
+      "category": "Существительные",
+      "example": "Lies den Anfang der Geschichte.",
+      "exampleTranslation": "Прочитай начало истории.",
+      "plural": "die Anfänge"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "society",
+      "translation": "общество",
+      "category": "Существительные",
+      "example": "Technology changes society.",
+      "exampleTranslation": "Технологии меняют общество."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Gesellschaft",
+      "translation": "общество",
+      "category": "Существительные",
+      "example": "Technologie verändert die Gesellschaft.",
+      "exampleTranslation": "Технологии меняют общество.",
+      "plural": "die Gesellschaften"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "parents",
+      "translation": "родители",
+      "category": "Существительные",
+      "example": "My parents live nearby.",
+      "exampleTranslation": "Мои родители живут неподалёку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Eltern",
+      "translation": "родители",
+      "category": "Существительные",
+      "example": "Meine Eltern wohnen in der Nähe.",
+      "exampleTranslation": "Мои родители живут неподалёку."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "meeting",
+      "translation": "встреча",
+      "category": "Существительные",
+      "example": "The meeting is on Monday.",
+      "exampleTranslation": "Встреча состоится в понедельник."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Treffen",
+      "translation": "встреча",
+      "category": "Существительные",
+      "example": "Das Treffen findet am Montag statt.",
+      "exampleTranslation": "Встреча состоится в понедельник.",
+      "plural": "die Treffen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "luck",
+      "translation": "удача; счастье",
+      "category": "Существительные",
+      "example": "Good luck with your exam!",
+      "exampleTranslation": "Удачи на экзамене!"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Glück",
+      "translation": "удача; счастье",
+      "category": "Существительные",
+      "example": "Viel Glück bei deiner Prüfung!",
+      "exampleTranslation": "Удачи на экзамене!"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "article",
+      "translation": "статья; артикль",
+      "category": "Существительные",
+      "example": "I read an interesting article.",
+      "exampleTranslation": "Я прочитал интересную статью."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "der Artikel",
+      "translation": "статья; артикль",
+      "category": "Существительные",
+      "example": "Ich habe einen interessanten Artikel gelesen.",
+      "exampleTranslation": "Я прочитал интересную статью.",
+      "plural": "die Artikel"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "gentleman",
+      "translation": "господин",
+      "category": "Существительные",
+      "example": "The gentleman is waiting.",
+      "exampleTranslation": "Господин ждёт."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Herr",
+      "translation": "господин",
+      "category": "Существительные",
+      "example": "Der Herr wartet.",
+      "exampleTranslation": "Господин ждёт.",
+      "plural": "die Herren"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "help",
+      "translation": "помощь",
+      "category": "Существительные",
+      "example": "Thank you for your help.",
+      "exampleTranslation": "Спасибо за твою помощь."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Hilfe",
+      "translation": "помощь",
+      "category": "Существительные",
+      "example": "Danke für deine Hilfe.",
+      "exampleTranslation": "Спасибо за твою помощь.",
+      "plural": "die Hilfen"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "politics",
+      "translation": "политика",
+      "category": "Существительные",
+      "example": "She is interested in politics.",
+      "exampleTranslation": "Она интересуется политикой."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Politik",
+      "translation": "политика",
+      "category": "Существительные",
+      "example": "Sie interessiert sich für Politik.",
+      "exampleTranslation": "Она интересуется политикой."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "internet",
+      "translation": "интернет",
+      "category": "Существительные",
+      "example": "The internet is slow today.",
+      "exampleTranslation": "Сегодня интернет медленный."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Internet",
+      "translation": "интернет",
+      "category": "Существительные",
+      "example": "Das Internet ist heute langsam.",
+      "exampleTranslation": "Сегодня интернет медленный."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "film",
+      "translation": "фильм",
+      "category": "Существительные",
+      "example": "We are watching a film.",
+      "exampleTranslation": "Мы смотрим фильм."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Film",
+      "translation": "фильм",
+      "category": "Существительные",
+      "example": "Wir schauen einen Film.",
+      "exampleTranslation": "Мы смотрим фильм.",
+      "plural": "die Filme"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "government",
+      "translation": "правительство",
+      "category": "Существительные",
+      "example": "The government made a decision.",
+      "exampleTranslation": "Правительство приняло решение."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Regierung",
+      "translation": "правительство",
+      "category": "Существительные",
+      "example": "Die Regierung hat eine Entscheidung getroffen.",
+      "exampleTranslation": "Правительство приняло решение.",
+      "plural": "die Regierungen"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "direction",
+      "translation": "направление",
+      "category": "Существительные",
+      "example": "We are going in the wrong direction.",
+      "exampleTranslation": "Мы идём в неправильном направлении."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "die Richtung",
+      "translation": "направление",
+      "category": "Существительные",
+      "example": "Wir gehen in die falsche Richtung.",
+      "exampleTranslation": "Мы идём в неправильном направлении.",
+      "plural": "die Richtungen"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "percent",
+      "translation": "процент",
+      "category": "Существительные",
+      "example": "The price rose by ten percent.",
+      "exampleTranslation": "Цена выросла на десять процентов."
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "das Prozent",
+      "translation": "процент",
+      "category": "Существительные",
+      "example": "Der Preis ist um zehn Prozent gestiegen.",
+      "exampleTranslation": "Цена выросла на десять процентов.",
+      "plural": "die Prozente"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "daughter",
+      "translation": "дочь",
+      "category": "Существительные",
+      "example": "Their daughter is five years old.",
+      "exampleTranslation": "Их дочери пять лет."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Tochter",
+      "translation": "дочь",
+      "category": "Существительные",
+      "example": "Ihre Tochter ist fünf Jahre alt.",
+      "exampleTranslation": "Их дочери пять лет.",
+      "plural": "die Töchter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "father",
+      "translation": "отец",
+      "category": "Существительные",
+      "example": "My father is at home.",
+      "exampleTranslation": "Мой отец дома."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Vater",
+      "translation": "отец",
+      "category": "Существительные",
+      "example": "Mein Vater ist zu Hause.",
+      "exampleTranslation": "Мой отец дома.",
+      "plural": "die Väter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "mother",
+      "translation": "мать",
+      "category": "Существительные",
+      "example": "My mother likes flowers.",
+      "exampleTranslation": "Моя мать любит цветы."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Mutter",
+      "translation": "мать",
+      "category": "Существительные",
+      "example": "Meine Mutter mag Blumen.",
+      "exampleTranslation": "Моя мать любит цветы.",
+      "plural": "die Mütter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "brother",
+      "translation": "брат",
+      "category": "Существительные",
+      "example": "My brother lives in Bern.",
+      "exampleTranslation": "Мой брат живёт в Берне."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Bruder",
+      "translation": "брат",
+      "category": "Существительные",
+      "example": "Mein Bruder wohnt in Bern.",
+      "exampleTranslation": "Мой брат живёт в Берне.",
+      "plural": "die Brüder"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sister",
+      "translation": "сестра",
+      "category": "Существительные",
+      "example": "My sister speaks English.",
+      "exampleTranslation": "Моя сестра говорит по-английски."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Schwester",
+      "translation": "сестра",
+      "category": "Существительные",
+      "example": "Meine Schwester spricht Englisch.",
+      "exampleTranslation": "Моя сестра говорит по-английски.",
+      "plural": "die Schwestern"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "family",
+      "translation": "семья",
+      "category": "Существительные",
+      "example": "We are a big family.",
+      "exampleTranslation": "У нас большая семья."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Familie",
+      "translation": "семья",
+      "category": "Существительные",
+      "example": "Wir sind eine grosse Familie.",
+      "exampleTranslation": "У нас большая семья.",
+      "plural": "die Familien"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "child",
+      "translation": "ребёнок",
+      "category": "Существительные",
+      "example": "The child is playing.",
+      "exampleTranslation": "Ребёнок играет."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Kind",
+      "translation": "ребёнок",
+      "category": "Существительные",
+      "example": "Das Kind spielt.",
+      "exampleTranslation": "Ребёнок играет.",
+      "plural": "die Kinder"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "teacher",
+      "translation": "учитель",
+      "category": "Существительные",
+      "example": "The teacher explains the exercise.",
+      "exampleTranslation": "Учитель объясняет упражнение."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Lehrer",
+      "translation": "учитель",
+      "category": "Существительные",
+      "example": "Der Lehrer erklärt die Übung.",
+      "exampleTranslation": "Учитель объясняет упражнение.",
+      "plural": "die Lehrer"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "student",
+      "translation": "студент",
+      "category": "Существительные",
+      "example": "The student is reading.",
+      "exampleTranslation": "Студент читает."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Student",
+      "translation": "студент",
+      "category": "Существительные",
+      "example": "Der Student liest.",
+      "exampleTranslation": "Студент читает.",
+      "plural": "die Studenten"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "exercise",
+      "translation": "упражнение",
+      "category": "Существительные",
+      "example": "This exercise is easy.",
+      "exampleTranslation": "Это упражнение лёгкое."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Übung",
+      "translation": "упражнение",
+      "category": "Существительные",
+      "example": "Diese Übung ist einfach.",
+      "exampleTranslation": "Это упражнение лёгкое.",
+      "plural": "die Übungen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "lesson",
+      "translation": "урок",
+      "category": "Существительные",
+      "example": "The lesson begins at ten.",
+      "exampleTranslation": "Урок начинается в десять."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Lektion",
+      "translation": "урок",
+      "category": "Существительные",
+      "example": "Die Lektion beginnt um zehn.",
+      "exampleTranslation": "Урок начинается в десять.",
+      "plural": "die Lektionen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "letter",
+      "translation": "письмо",
+      "category": "Существительные",
+      "example": "I received a letter.",
+      "exampleTranslation": "Я получил письмо."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Brief",
+      "translation": "письмо",
+      "category": "Существительные",
+      "example": "Ich habe einen Brief bekommen.",
+      "exampleTranslation": "Я получил письмо.",
+      "plural": "die Briefe"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "question",
+      "translation": "вопрос",
+      "category": "Существительные",
+      "example": "I have a question.",
+      "exampleTranslation": "У меня есть вопрос."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Frage",
+      "translation": "вопрос",
+      "category": "Существительные",
+      "example": "Ich habe eine Frage.",
+      "exampleTranslation": "У меня есть вопрос.",
+      "plural": "die Fragen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "answer",
+      "translation": "ответ",
+      "category": "Существительные",
+      "example": "I know the answer.",
+      "exampleTranslation": "Я знаю ответ."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Antwort",
+      "translation": "ответ",
+      "category": "Существительные",
+      "example": "Ich kenne die Antwort.",
+      "exampleTranslation": "Я знаю ответ.",
+      "plural": "die Antworten"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "mistake",
+      "translation": "ошибка",
+      "category": "Существительные",
+      "example": "Everyone makes mistakes.",
+      "exampleTranslation": "Все делают ошибки."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Fehler",
+      "translation": "ошибка",
+      "category": "Существительные",
+      "example": "Alle machen Fehler.",
+      "exampleTranslation": "Все делают ошибки.",
+      "plural": "die Fehler"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "language",
+      "translation": "язык",
+      "category": "Существительные",
+      "example": "Which language are you learning?",
+      "exampleTranslation": "Какой язык ты учишь?"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Sprache",
+      "translation": "язык",
+      "category": "Существительные",
+      "example": "Welche Sprache lernst du?",
+      "exampleTranslation": "Какой язык ты учишь?",
+      "plural": "die Sprachen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "word",
+      "translation": "слово",
+      "category": "Существительные",
+      "example": "What does this word mean?",
+      "exampleTranslation": "Что означает это слово?"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Wort",
+      "translation": "слово",
+      "category": "Существительные",
+      "example": "Was bedeutet dieses Wort?",
+      "exampleTranslation": "Что означает это слово?",
+      "plural": "die Wörter"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sentence",
+      "translation": "предложение",
+      "category": "Существительные",
+      "example": "Read the sentence again.",
+      "exampleTranslation": "Прочитай предложение ещё раз."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Satz",
+      "translation": "предложение",
+      "category": "Существительные",
+      "example": "Lies den Satz noch einmal.",
+      "exampleTranslation": "Прочитай предложение ещё раз.",
+      "plural": "die Sätze"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "picture",
+      "translation": "изображение",
+      "category": "Существительные",
+      "example": "Look at this picture.",
+      "exampleTranslation": "Посмотри на эту картинку."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Bild",
+      "translation": "изображение",
+      "category": "Существительные",
+      "example": "Schau dir dieses Bild an.",
+      "exampleTranslation": "Посмотри на эту картинку.",
+      "plural": "die Bilder"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "colour",
+      "translation": "цвет",
+      "category": "Существительные",
+      "example": "What colour do you like?",
+      "exampleTranslation": "Какой цвет тебе нравится?"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Farbe",
+      "translation": "цвет",
+      "category": "Существительные",
+      "example": "Welche Farbe magst du?",
+      "exampleTranslation": "Какой цвет тебе нравится?",
+      "plural": "die Farben"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "shape",
+      "translation": "форма",
+      "category": "Существительные",
+      "example": "The shape is round.",
+      "exampleTranslation": "Форма круглая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Form",
+      "translation": "форма",
+      "category": "Существительные",
+      "example": "Die Form ist rund.",
+      "exampleTranslation": "Форма круглая.",
+      "plural": "die Formen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "corner",
+      "translation": "угол",
+      "category": "Существительные",
+      "example": "The shop is on the corner.",
+      "exampleTranslation": "Магазин на углу."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Ecke",
+      "translation": "угол",
+      "category": "Существительные",
+      "example": "Das Geschäft ist an der Ecke.",
+      "exampleTranslation": "Магазин на углу.",
+      "plural": "die Ecken"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "street",
+      "translation": "улица",
+      "category": "Существительные",
+      "example": "The street is quiet.",
+      "exampleTranslation": "Улица тихая."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Strasse",
+      "translation": "улица",
+      "category": "Существительные",
+      "example": "Die Strasse ist ruhig.",
+      "exampleTranslation": "Улица тихая.",
+      "plural": "die Strassen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "address",
+      "translation": "адрес",
+      "category": "Существительные",
+      "example": "What is your address?",
+      "exampleTranslation": "Какой у тебя адрес?"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Adresse",
+      "translation": "адрес",
+      "category": "Существительные",
+      "example": "Wie lautet deine Adresse?",
+      "exampleTranslation": "Какой у тебя адрес?",
+      "plural": "die Adressen"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "number",
+      "translation": "номер",
+      "category": "Существительные",
+      "example": "Write down the number.",
+      "exampleTranslation": "Запиши номер."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Nummer",
+      "translation": "номер",
+      "category": "Существительные",
+      "example": "Schreib die Nummer auf.",
+      "exampleTranslation": "Запиши номер.",
+      "plural": "die Nummern"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "station",
+      "translation": "железнодорожный вокзал",
+      "category": "Существительные",
+      "example": "The station is nearby.",
+      "exampleTranslation": "Вокзал находится поблизости."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Bahnhof",
+      "translation": "железнодорожный вокзал",
+      "category": "Существительные",
+      "example": "Der Bahnhof ist in der Nähe.",
+      "exampleTranslation": "Вокзал находится поблизости.",
+      "plural": "die Bahnhöfe"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "ticket",
+      "translation": "билет на транспорт",
+      "category": "Существительные",
+      "example": "Buy a ticket before the journey.",
+      "exampleTranslation": "Купи билет перед поездкой."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Fahrkarte",
+      "translation": "билет на транспорт",
+      "category": "Существительные",
+      "example": "Kauf vor der Fahrt eine Fahrkarte.",
+      "exampleTranslation": "Купи билет перед поездкой.",
+      "plural": "die Fahrkarten"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "holiday",
+      "translation": "каникулы; отпуск",
+      "category": "Существительные",
+      "example": "We are on holiday.",
+      "exampleTranslation": "У нас отпуск."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "die Ferien",
+      "translation": "каникулы; отпуск",
+      "category": "Существительные",
+      "example": "Wir haben Ferien.",
+      "exampleTranslation": "У нас отпуск."
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "park",
+      "translation": "парк",
+      "category": "Существительные",
+      "example": "We walk in the park.",
+      "exampleTranslation": "Мы гуляем в парке."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Park",
+      "translation": "парк",
+      "category": "Существительные",
+      "example": "Wir spazieren im Park.",
+      "exampleTranslation": "Мы гуляем в парке.",
+      "plural": "die Parks"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "garden",
+      "translation": "сад",
+      "category": "Существительные",
+      "example": "Flowers grow in the garden.",
+      "exampleTranslation": "В саду растут цветы."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Garten",
+      "translation": "сад",
+      "category": "Существительные",
+      "example": "Im Garten wachsen Blumen.",
+      "exampleTranslation": "В саду растут цветы.",
+      "plural": "die Gärten"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "tree",
+      "translation": "дерево",
+      "category": "Существительные",
+      "example": "The tree is tall.",
+      "exampleTranslation": "Дерево высокое."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Baum",
+      "translation": "дерево",
+      "category": "Существительные",
+      "example": "Der Baum ist hoch.",
+      "exampleTranslation": "Дерево высокое.",
+      "plural": "die Bäume"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "river",
+      "translation": "река",
+      "category": "Существительные",
+      "example": "We live near a river.",
+      "exampleTranslation": "Мы живём рядом с рекой."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "der Fluss",
+      "translation": "река",
+      "category": "Существительные",
+      "example": "Wir wohnen in der Nähe eines Flusses.",
+      "exampleTranslation": "Мы живём рядом с рекой.",
+      "plural": "die Flüsse"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "sea",
+      "translation": "море",
+      "category": "Существительные",
+      "example": "I want to see the sea.",
+      "exampleTranslation": "Я хочу увидеть море."
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "das Meer",
+      "translation": "море",
+      "category": "Существительные",
+      "example": "Ich möchte das Meer sehen.",
+      "exampleTranslation": "Я хочу увидеть море.",
+      "plural": "die Meere"
     }
   ]
 }
