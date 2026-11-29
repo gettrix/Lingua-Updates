@@ -1,5 +1,5 @@
 {
-  "revision": 9,
+  "revision": 10,
   "words": [
     {
       "language": "en",
@@ -10126,6 +10126,708 @@
       "example": "Ich möchte das Meer sehen.",
       "exampleTranslation": "Я хочу увидеть море.",
       "plural": "die Meere"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "have to",
+      "translation": "быть вынужденным; нужно",
+      "example": "I have to go to work.",
+      "exampleTranslation": "Мне нужно идти на работу.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "there is",
+      "translation": "есть; имеется",
+      "example": "There is a shop nearby.",
+      "exampleTranslation": "Поблизости есть магазин.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "there are",
+      "translation": "есть; имеются",
+      "example": "There are two chairs in the room.",
+      "exampleTranslation": "В комнате есть два стула.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "would like",
+      "translation": "хотел бы",
+      "example": "I would like a cup of tea.",
+      "exampleTranslation": "Я хотел бы чашку чая.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "get up",
+      "translation": "вставать",
+      "example": "I get up at seven.",
+      "exampleTranslation": "Я встаю в семь.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "on time",
+      "translation": "вовремя",
+      "example": "The train arrived on time.",
+      "exampleTranslation": "Поезд прибыл вовремя.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "what about",
+      "translation": "как насчёт",
+      "example": "What about a cup of coffee?",
+      "exampleTranslation": "Как насчёт чашки кофе?",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "up",
+      "translation": "вверх; наверху",
+      "example": "Look up at the sky.",
+      "exampleTranslation": "Посмотри вверх, на небо.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "more",
+      "translation": "больше; ещё",
+      "example": "I need more time.",
+      "exampleTranslation": "Мне нужно больше времени.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "many",
+      "translation": "много; многие",
+      "example": "There are many books here.",
+      "exampleTranslation": "Здесь много книг.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "other",
+      "translation": "другой; прочий",
+      "example": "Where is the other shoe?",
+      "exampleTranslation": "Где другой ботинок?",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A1",
+      "term": "most",
+      "translation": "большинство; самый",
+      "example": "Most people agree.",
+      "exampleTranslation": "Большинство людей согласны.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "even",
+      "translation": "даже; ровный",
+      "example": "Even my brother knows the answer.",
+      "exampleTranslation": "Даже мой брат знает ответ.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "that is",
+      "translation": "то есть; а именно",
+      "example": "We meet tomorrow, that is, on Monday.",
+      "exampleTranslation": "Мы встречаемся завтра, то есть в понедельник.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "as is",
+      "translation": "как есть; без изменений",
+      "example": "I bought the chair as is.",
+      "exampleTranslation": "Я купил стул в том виде, в каком он был.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "at all",
+      "translation": "совсем; вообще",
+      "example": "I do not understand it at all.",
+      "exampleTranslation": "Я совсем этого не понимаю.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "all of",
+      "translation": "все из; весь",
+      "example": "All of us are ready.",
+      "exampleTranslation": "Мы все готовы.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "get in",
+      "translation": "входить; садиться внутрь",
+      "example": "Get in the car, please.",
+      "exampleTranslation": "Садись в машину, пожалуйста.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "get on",
+      "translation": "садиться в транспорт; ладить",
+      "example": "Get on the bus at the next stop.",
+      "exampleTranslation": "Садись в автобус на следующей остановке.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "this time",
+      "translation": "в этот раз",
+      "example": "This time we will arrive early.",
+      "exampleTranslation": "В этот раз мы приедем рано.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "think of",
+      "translation": "думать о; придумать",
+      "example": "Can you think of an example?",
+      "exampleTranslation": "Можешь придумать пример?",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "think about",
+      "translation": "думать о; обдумывать",
+      "example": "Think about your answer.",
+      "exampleTranslation": "Обдумай свой ответ.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "just now",
+      "translation": "только что",
+      "example": "She called me just now.",
+      "exampleTranslation": "Она только что мне позвонила.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "go on",
+      "translation": "продолжать",
+      "example": "Please go on with your story.",
+      "exampleTranslation": "Пожалуйста, продолжай свой рассказ.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "as well",
+      "translation": "тоже; также",
+      "example": "I speak German as well.",
+      "exampleTranslation": "Я также говорю по-немецки.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "this way",
+      "translation": "сюда; таким образом",
+      "example": "Come this way, please.",
+      "exampleTranslation": "Идите сюда, пожалуйста.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "some time",
+      "translation": "некоторое время",
+      "example": "It took some time to finish.",
+      "exampleTranslation": "Чтобы закончить, понадобилось некоторое время.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "be right",
+      "translation": "быть правым",
+      "example": "You may be right.",
+      "exampleTranslation": "Возможно, ты прав.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "so-so",
+      "translation": "так себе",
+      "example": "The film was so-so.",
+      "exampleTranslation": "Фильм был так себе.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "A2",
+      "term": "not even",
+      "translation": "даже не",
+      "example": "He did not even say hello.",
+      "exampleTranslation": "Он даже не поздоровался.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "all but",
+      "translation": "почти; практически",
+      "example": "The work is all but finished.",
+      "exampleTranslation": "Работа почти закончена.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "get by",
+      "translation": "справляться; обходиться",
+      "example": "I can get by with basic German.",
+      "exampleTranslation": "Я могу обойтись базовым немецким.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "make it",
+      "translation": "успеть; справиться",
+      "example": "We can still make it on time.",
+      "exampleTranslation": "Мы ещё можем успеть вовремя.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "go with",
+      "translation": "сочетаться с; идти с",
+      "example": "This shirt goes with your trousers.",
+      "exampleTranslation": "Эта рубашка подходит к твоим брюкам.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "go by",
+      "translation": "проходить; проезжать мимо",
+      "example": "Several buses go by every hour.",
+      "exampleTranslation": "Каждый час мимо проезжает несколько автобусов.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "make out",
+      "translation": "различать; разобрать",
+      "example": "I could not make out the words.",
+      "exampleTranslation": "Я не мог разобрать слова.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "think up",
+      "translation": "придумывать",
+      "example": "We need to think up a new idea.",
+      "exampleTranslation": "Нам нужно придумать новую идею.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "about time",
+      "translation": "давно пора",
+      "example": "It is about time we left.",
+      "exampleTranslation": "Нам давно пора уходить.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "make up for",
+      "translation": "компенсировать; наверстать",
+      "example": "We must make up for lost time.",
+      "exampleTranslation": "Нам нужно наверстать упущенное время.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B1",
+      "term": "one-to-one",
+      "translation": "один на один",
+      "example": "I prefer one-to-one lessons.",
+      "exampleTranslation": "Я предпочитаю индивидуальные уроки.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "en",
+      "level": "B2",
+      "term": "would-be",
+      "translation": "потенциальный; будущий",
+      "example": "The course is for would-be teachers.",
+      "exampleTranslation": "Курс предназначен для будущих учителей.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "an sein",
+      "translation": "быть включённым",
+      "example": "Das Licht ist noch an.",
+      "exampleTranslation": "Свет ещё включён.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "aus sein",
+      "translation": "быть выключенным",
+      "example": "Der Fernseher ist aus.",
+      "exampleTranslation": "Телевизор выключен.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "dabei sein",
+      "translation": "участвовать; присутствовать",
+      "example": "Bist du morgen dabei?",
+      "exampleTranslation": "Ты завтра участвуешь?",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "recht haben",
+      "translation": "быть правым",
+      "example": "Du hast recht.",
+      "exampleTranslation": "Ты прав.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "vor allem",
+      "translation": "прежде всего; особенно",
+      "example": "Ich lerne vor allem Deutsch.",
+      "exampleTranslation": "Я учу прежде всего немецкий.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "zum Beispiel",
+      "translation": "например",
+      "example": "Du kannst zum Beispiel den Bus nehmen.",
+      "exampleTranslation": "Ты можешь, например, поехать на автобусе.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "nach wie vor",
+      "translation": "по-прежнему",
+      "example": "Das Problem besteht nach wie vor.",
+      "exampleTranslation": "Проблема по-прежнему существует.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "aufgrund",
+      "translation": "на основании; из-за",
+      "example": "Aufgrund des Wetters fällt der Ausflug aus.",
+      "exampleTranslation": "Из-за погоды экскурсия отменяется.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "sechs",
+      "translation": "шесть",
+      "example": "Ich stehe um sechs Uhr auf.",
+      "exampleTranslation": "Я встаю в шесть часов.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "sieben",
+      "translation": "семь",
+      "example": "Der Kurs beginnt um sieben.",
+      "exampleTranslation": "Курс начинается в семь.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "acht",
+      "translation": "восемь",
+      "example": "Der Laden öffnet um acht Uhr.",
+      "exampleTranslation": "Магазин открывается в восемь.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "neun",
+      "translation": "девять",
+      "example": "Wir treffen uns um neun Uhr.",
+      "exampleTranslation": "Мы встретимся в девять.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "zehn",
+      "translation": "десять",
+      "example": "Das dauert zehn Minuten.",
+      "exampleTranslation": "Это занимает десять минут.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "heute",
+      "translation": "сегодня",
+      "example": "Heute habe ich frei.",
+      "exampleTranslation": "Сегодня у меня выходной.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "morgen",
+      "translation": "завтра",
+      "example": "Morgen arbeite ich nicht.",
+      "exampleTranslation": "Завтра я не работаю.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "gestern",
+      "translation": "вчера",
+      "example": "Gestern war ich zu Hause.",
+      "exampleTranslation": "Вчера я был дома.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "immer",
+      "translation": "всегда",
+      "example": "Ich komme immer pünktlich.",
+      "exampleTranslation": "Я всегда прихожу вовремя.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "nie",
+      "translation": "никогда",
+      "example": "Ich rauche nie.",
+      "exampleTranslation": "Я никогда не курю.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "oft",
+      "translation": "часто",
+      "example": "Wir gehen oft spazieren.",
+      "exampleTranslation": "Мы часто гуляем.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "manchmal",
+      "translation": "иногда",
+      "example": "Manchmal fahre ich mit dem Zug.",
+      "exampleTranslation": "Иногда я езжу на поезде.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "selten",
+      "translation": "редко",
+      "example": "Ich esse selten Fleisch.",
+      "exampleTranslation": "Я редко ем мясо.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "schon",
+      "translation": "уже",
+      "example": "Ich bin schon fertig.",
+      "exampleTranslation": "Я уже закончил.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A1",
+      "term": "noch",
+      "translation": "ещё",
+      "example": "Ich brauche noch fünf Minuten.",
+      "exampleTranslation": "Мне нужно ещё пять минут.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "erst",
+      "translation": "только; лишь",
+      "example": "Der Zug fährt erst um zehn.",
+      "exampleTranslation": "Поезд отправляется только в десять.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "sobald",
+      "translation": "как только",
+      "example": "Ich rufe dich an, sobald ich da bin.",
+      "exampleTranslation": "Я позвоню тебе, как только буду на месте.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "seit",
+      "translation": "с; начиная с",
+      "example": "Ich wohne seit einem Jahr hier.",
+      "exampleTranslation": "Я живу здесь уже год.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "bis",
+      "translation": "до",
+      "example": "Ich arbeite bis fünf Uhr.",
+      "exampleTranslation": "Я работаю до пяти часов.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "während",
+      "translation": "во время; пока",
+      "example": "Während der Pause trinke ich Kaffee.",
+      "exampleTranslation": "Во время перерыва я пью кофе.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "trotz",
+      "translation": "несмотря на",
+      "example": "Trotz des Regens gehen wir spazieren.",
+      "exampleTranslation": "Несмотря на дождь, мы идём гулять.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "wegen",
+      "translation": "из-за",
+      "example": "Wegen des Regens bleiben wir zu Hause.",
+      "exampleTranslation": "Из-за дождя мы остаёмся дома.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "statt",
+      "translation": "вместо",
+      "example": "Ich nehme Tee statt Kaffee.",
+      "exampleTranslation": "Я возьму чай вместо кофе.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "innerhalb",
+      "translation": "внутри; в течение",
+      "example": "Bitte antworten Sie innerhalb einer Woche.",
+      "exampleTranslation": "Пожалуйста, ответьте в течение недели.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "B1",
+      "term": "ausserhalb",
+      "translation": "за пределами",
+      "example": "Er wohnt ausserhalb der Stadt.",
+      "exampleTranslation": "Он живёт за пределами города.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "gegenüber",
+      "translation": "напротив; по отношению к",
+      "example": "Die Apotheke liegt gegenüber dem Bahnhof.",
+      "exampleTranslation": "Аптека находится напротив вокзала.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "entlang",
+      "translation": "вдоль",
+      "example": "Wir gehen den Fluss entlang.",
+      "exampleTranslation": "Мы идём вдоль реки.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "durch",
+      "translation": "через; сквозь",
+      "example": "Wir gehen durch den Park.",
+      "exampleTranslation": "Мы идём через парк.",
+      "category": "Базовая лексика и выражения"
+    },
+    {
+      "language": "de",
+      "level": "A2",
+      "term": "um",
+      "translation": "вокруг; в (время)",
+      "example": "Wir treffen uns um acht Uhr.",
+      "exampleTranslation": "Мы встречаемся в восемь часов.",
+      "category": "Базовая лексика и выражения"
     }
   ]
 }
