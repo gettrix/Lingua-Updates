@@ -1,0 +1,40 @@
+name: Build supplemental artwork
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/art_map.txt'
+      - 'scripts/build_art_extra.py'
+      - '.github/workflows/artwork.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lingua-artwork
+  cancel-in-progress: false
+jobs:
+  artwork:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned drawing dependencies
+        run: |
+          npm install --ignore-scripts --no-save --no-package-lock @tabler/icons@3.53.0
+          python -m pip install cairosvg==2.7.1 Pillow==11.3.0
+      - name: Render and validate
+        run: python scripts/build_art_extra.py
+      - name: Commit only supplemental content
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/art-extra.json content/ARTWORK-LICENSE.txt content/art-build-report.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Generate validated supplemental Lingua artwork"
+          git push origin HEAD:main
