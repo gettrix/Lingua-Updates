@@ -1,0 +1,257 @@
+icon|english|german|russian|quiz
+table|table|der Tisch|стол|1
+lamp|lamp|die Lampe|лампа|1
+bookshelf|shelf|das Regal|полка|1
+floor|floor|der Boden|пол|1
+wall|wall|die Wand|стена|1
+ceiling|ceiling|die Zimmerdecke|потолок|0
+bath|bathroom|das Badezimmer|ванная комната|1
+shower|shower|die Dusche|душ|1
+soap|soap|die Seife|мыло|1
+wash-machine|washing machine|die Waschmaschine|стиральная машина|1
+fridge|fridge|der Kühlschrank|холодильник|1
+microwave|microwave|die Mikrowelle|микроволновка|1
+cooktop|stove|der Herd|плита|1
+oven|oven|der Backofen|духовка|1
+mirror|mirror|der Spiegel|зеркало|1
+bucket|bucket|der Eimer|ведро|1
+toothbrush|toothbrush|die Zahnbürste|зубная щётка|1
+toilet-paper|toilet paper|das Toilettenpapier|туалетная бумага|1
+armchair|armchair|der Sessel|кресло|1
+sofa|sofa|das Sofa|диван|1
+hanger|hanger|der Kleiderbügel|вешалка|1
+ironing|iron|das Bügeleisen|утюг|1
+vacuum-cleaner|vacuum cleaner|der Staubsauger|пылесос|1
+broom|broom|der Besen|метла|1
+plant|plant|die Pflanze|растение|1
+flower|flower|die Blume|цветок|1
+cactus|cactus|der Kaktus|кактус|1
+leaf|leaf|das Blatt|лист растения|1
+seedling|seedling|der Setzling|саженец|1
+mushroom|mushroom|der Pilz|гриб|1
+lemon|lemon|die Zitrone|лимон|1
+orange|orange|die Orange|апельсин|1
+grape|grape|die Weintraube|виноградина|1
+cherry|cherry|die Kirsche|вишня|1
+strawberry|strawberry|die Erdbeere|клубника|1
+melon|melon|die Melone|дыня|1
+watermelon|watermelon|die Wassermelone|арбуз|1
+egg|egg|das Ei|яйцо|1
+pizza|pizza|die Pizza|пицца|1
+burger|burger|der Burger|бургер|1
+sandwich|sandwich|das Sandwich|сэндвич|1
+cake|cake|der Kuchen|пирог|1
+cookie|cookie|der Keks|печенье|1
+ice-cream|ice cream|das Eis|мороженое|1
+candy|candy|die Süssigkeit|конфета|1
+bottle|bottle|die Flasche|бутылка|1
+glass|glass|das Glas|стакан|1
+mug|mug|der Becher|кружка|1
+salad|salad|der Salat|салат|1
+pepper|pepper|die Paprika|болгарский перец|1
+onion|onion|die Zwiebel|лук|1
+garlic|garlic|der Knoblauch|чеснок|1
+honey|honey|der Honig|мёд|1
+butter|butter|die Butter|сливочное масло|1
+sugar|sugar|der Zucker|сахар|1
+sock|sock|die Socke|носок|1
+hat|hat|der Hut|шляпа|1
+cap|cap|die Kappe|кепка|1
+glove|glove|der Handschuh|перчатка|1
+scarf|scarf|der Schal|шарф|1
+jacket|jacket|die Jacke|куртка|1
+belt|belt|der Gürtel|ремень|1
+sunglasses|sunglasses|die Sonnenbrille|солнечные очки|1
+eyeglass|glasses|die Brille|очки|1
+umbrella|umbrella|der Regenschirm|зонт|1
+backpack|backpack|der Rucksack|рюкзак|1
+wallet|wallet|die Geldbörse|кошелёк|1
+watch|watch|die Armbanduhr|наручные часы|1
+diamond|diamond|der Diamant|алмаз|1
+ring|ring|der Ring|кольцо|1
+paw|paw|die Pfote|лапа|1
+horse|horse|das Pferd|лошадь|1
+turtle|turtle|die Schildkröte|черепаха|1
+butterfly|butterfly|der Schmetterling|бабочка|1
+bug|beetle|der Käfer|жук|1
+spider|spider|die Spinne|паук|1
+bee|bee|die Biene|пчела|1
+fish-bone|fishbone|die Fischgräte|рыбья кость|1
+rabbit|rabbit|das Kaninchen|кролик|1
+pig|pig|das Schwein|свинья|1
+deer|deer|der Hirsch|олень|1
+snake|snake|die Schlange|змея|1
+feather|feather|die Feder|перо|1
+egg-cracked|eggshell|die Eierschale|яичная скорлупа|1
+moon|moon|der Mond|луна|1
+star|star|der Stern|звезда|1
+cloud|cloud|die Wolke|облако|1
+rainbow|rainbow|der Regenbogen|радуга|1
+cloud-storm|thunderstorm|das Gewitter|гроза|1
+bolt|lightning|der Blitz|молния|1
+waves|wave|die Welle|волна|1
+droplet-half|humidity|die Luftfeuchtigkeit|влажность|0
+beach|beach|der Strand|пляж|1
+island|island|die Insel|остров|1
+campfire|campfire|das Lagerfeuer|костёр|1
+tent|tent|das Zelt|палатка|1
+trees|park|der Park|парк|1
+caravan|caravan|der Wohnwagen|жилой прицеп|1
+truck|truck|der Lastwagen|грузовик|1
+motorbike|motorcycle|das Motorrad|мотоцикл|1
+scooter|scooter|der Roller|самокат|1
+tractor|tractor|der Traktor|трактор|1
+ship|ship|das Schiff|корабль|1
+sailboat|sailboat|das Segelboot|парусник|1
+helicopter|helicopter|der Hubschrauber|вертолёт|1
+ambulance|ambulance|der Krankenwagen|скорая помощь|1
+firetruck|fire engine|das Feuerwehrauto|пожарная машина|1
+traffic-lights|traffic light|die Ampel|светофор|1
+gas-station|petrol station|die Tankstelle|заправочная станция|1
+parking|parking space|der Parkplatz|парковочное место|1
+road-sign|road sign|das Verkehrsschild|дорожный знак|1
+steering-wheel|steering wheel|das Lenkrad|руль|1
+wheel|wheel|das Rad|колесо|1
+engine|engine|der Motor|двигатель|1
+battery|battery|die Batterie|батарея|1
+plug|plug|der Stecker|штекер|1
+outlet|socket|die Steckdose|розетка|1
+toggle-left|switch|der Schalter|выключатель|1
+wire|wire|der Draht|провод|1
+bulb|light bulb|die Glühbirne|лампочка|1
+flashlight|flashlight|die Taschenlampe|фонарик|1
+camera|camera|die Kamera|камера|1
+video|video camera|die Videokamera|видеокамера|1
+microphone|microphone|das Mikrofon|микрофон|1
+speakerphone|megaphone|das Megafon|мегафон|1
+device-tv|television|der Fernseher|телевизор|1
+device-laptop|laptop|der Laptop|ноутбук|1
+device-tablet|tablet|das Tablet|планшет|1
+device-watch|smartwatch|die Smartwatch|умные часы|1
+device-gamepad|game controller|der Gamecontroller|игровой контроллер|1
+router|router|der Router|роутер|1
+server|server|der Server|сервер|1
+database|database|die Datenbank|база данных|1
+network|network|das Netzwerk|сеть|0
+wifi|wireless network|das WLAN|беспроводная сеть|0
+lock|lock|das Schloss|замок|1
+password|password|das Passwort|пароль|0
+shield-lock|access control|die Zugriffskontrolle|контроль доступа|0
+hammer|hammer|der Hammer|молоток|1
+screwdriver|screwdriver|der Schraubendreher|отвёртка|1
+ruler|ruler|das Lineal|линейка|1
+scissors|scissors|die Schere|ножницы|1
+paint|paint roller|die Farbrolle|малярный валик|1
+brush|brush|der Pinsel|кисть|1
+ladder|ladder|die Leiter|лестница|1
+drill|drill|die Bohrmaschine|дрель|1
+magnet|magnet|der Magnet|магнит|1
+bandage|bandage|der Verband|повязка|1
+vaccine|injection|die Spritze|укол|1
+dental|tooth|der Zahn|зуб|1
+nose|nose|die Nase|нос|1
+bone|bone|der Knochen|кость|1
+lungs|lungs|die Lunge|лёгкие|1
+brain|brain|das Gehirn|мозг|1
+stethoscope|stethoscope|das Stethoskop|стетоскоп|1
+first-aid-kit|first aid kit|der Verbandkasten|аптечка|1
+pills|pharmacy|die Apotheke|аптека|0
+thermometer|thermometer|das Thermometer|термометр|1
+wheelchair|wheelchair|der Rollstuhl|инвалидная коляска|1
+crutches|crutches|die Krücken|костыли|1
+mail|envelope|der Umschlag|конверт|1
+mailbox|mailbox|der Briefkasten|почтовый ящик|1
+calendar|calendar|der Kalender|календарь|1
+calendar-event|appointment|der Termin|назначенная встреча|0
+alarm|alarm clock|der Wecker|будильник|1
+hourglass|hourglass|die Sanduhr|песочные часы|1
+notebook|notebook|das Notizbuch|блокнот|1
+clipboard|clipboard|das Klemmbrett|планшет для бумаг|1
+certificate|certificate|die Bescheinigung|справка|0
+file-certificate|diploma|das Diplom|диплом|1
+briefcase|briefcase|die Aktentasche|портфель|1
+id|identity card|der Ausweis|удостоверение личности|1
+passport|passport|der Reisepass|паспорт|1
+credit-card|credit card|die Kreditkarte|кредитная карта|1
+coin|coin|die Münze|монета|1
+pig-money|piggy bank|das Sparschwein|копилка|1
+tag|price tag|das Preisschild|ценник|1
+receipt-refund|refund|die Rückerstattung|возврат денег|0
+discount|discount|der Rabatt|скидка|0
+barcode|barcode|der Strichcode|штрихкод|1
+qrcode|QR code|der QR-Code|QR-код|1
+scale|scale|die Waage|весы|1
+gift|gift|das Geschenk|подарок|1
+balloon|balloon|der Luftballon|воздушный шар|1
+trophy|trophy|der Pokal|кубок|1
+medal|medal|die Medaille|медаль|1
+ball-football|football|der Fussball|футбольный мяч|1
+ball-basketball|basketball|der Basketball|баскетбольный мяч|1
+dumbbell|dumbbell|die Hantel|гантель|1
+barbell|barbell|die Langhantel|штанга|1
+guitar-pick|guitar pick|das Plektrum|медиатор|1
+piano|piano|das Klavier|пианино|1
+music|music|die Musik|музыка|0
+palette|palette|die Palette|палитра|1
+puzzle|puzzle|das Puzzle|пазл|1
+chess|chess|das Schach|шахматы|1
+dice|dice|der Würfel|игральный кубик|1
+building-bank|bank|die Bank|банк|1
+building-church|church|die Kirche|церковь|1
+building-factory|factory|die Fabrik|фабрика|1
+building-warehouse|warehouse|das Lager|склад|1
+building-bridge|bridge|die Brücke|мост|1
+building-lighthouse|lighthouse|der Leuchtturm|маяк|1
+building-castle|castle|das Schloss|замок (дворец)|1
+building-skyscraper|skyscraper|das Hochhaus|высотное здание|1
+elevator|elevator|der Aufzug|лифт|1
+stairs|stairs|die Treppe|лестница|1
+door-enter|entrance|der Eingang|вход|0
+door-exit|exit|der Ausgang|выход|0
+sign-left|direction|die Richtung|направление|0
+target|goal|das Ziel|цель|0
+chart-line|progress|der Fortschritt|прогресс|0
+shield-check|safety|die Sicherheit|безопасность|0
+alert-triangle|risk|das Risiko|риск|0
+handshake|agreement|die Vereinbarung|договорённость|0
+clipboard-check|task|die Aufgabe|задача|0
+users|team|das Team|команда|0
+user-tie|employer|der Arbeitgeber|работодатель|0
+user-search|interview|das Vorstellungsgespräch|собеседование|0
+books|knowledge|das Wissen|знание|0
+school|training|die Schulung|обучение персонала|0
+message-question|question|die Frage|вопрос|0
+message-check|answer|die Antwort|ответ|0
+language|language|die Sprache|язык|0
+git-compare|compare|vergleichen|сравнивать|0
+repeat|repeat|wiederholen|повторять|0
+send|send|senden|отправлять|0
+download|receive|erhalten|получать|0
+shopping-bag|buy|kaufen|покупать|0
+cash-register|cashier|der Kassierer|кассир|1
+calendar-x|cancel|absagen|отменять|0
+clock-pause|break|die Pause|перерыв|0
+chart-bar|assessment|die Beurteilung|оценка|0
+hierarchy|framework|der Rahmen|рамки|0
+chart-pie|allocation|die Zuweisung|распределение|0
+adjustments|configuration|die Konfiguration|конфигурация|0
+gavel|legislation|die Gesetzgebung|законодательство|0
+arrows-exchange|reciprocity|die Gegenseitigkeit|взаимность|0
+arrows-join|convergence|die Konvergenz|сближение|0
+arrows-split|divergence|die Divergenz|расхождение|0
+filter|criterion|das Kriterium|критерий|0
+recycle|sustainability|die Nachhaltigkeit|устойчивое развитие|0
+alert-circle|obstacle|das Hindernis|препятствие|0
+hourglass-high|delay|die Verspätung|опоздание|0
+chart-arcs|efficiency|die Effizienz|эффективность|0
+git-branch|alternative|die Alternative|альтернатива|0
+replace|replacement|der Ersatz|замена|0
+checks|confirmation|die Bestätigung|подтверждение|0
+list-details|instruction|die Anweisung|указание|0
+message-report|complaint|die Beschwerde|жалоба|0
+timeline|deadline|die Frist|крайний срок|0
+stack-2|capacity|die Kapazität|ёмкость|0
+plug-connected|connection|die Verbindung|соединение|0
+cloud-off|outage|der Ausfall|сбой|0
+exclamation-mark|fault|der Defekt|неисправность|0
+shield-exclamation|vulnerability|die Schwachstelle|уязвимость|0
